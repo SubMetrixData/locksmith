@@ -1,0 +1,8863 @@
+{
+ "generated": "2026-12-01 19:27",
+ "generated_utc": "2026-12-02T00:27:32+00:00",
+ "source": {
+  "prices": "Action Network, every book's current price (fetched 19:27)",
+  "prices_at": "2026-12-01 19:27",
+  "games": 39,
+  "n_quotes": 831,
+  "books": [
+   "BetMGM",
+   "BetRivers",
+   "Caesars",
+   "DraftKings",
+   "FanDuel",
+   "Fanatics",
+   "bet365"
+  ],
+  "by_sport": {
+   "cfb": 10,
+   "nba": 6,
+   "nfl": 14,
+   "nhl": 9
+  },
+  "age_h": 0.01,
+  "tickets": 0,
+  "captured_openers": 326
+ },
+ "arbs": [
+  {
+   "sport": "nhl",
+   "game_id": "2026020446",
+   "game": "PIT at STL",
+   "start": "2026-12-03T01:00Z",
+   "mk": "total",
+   "kind": "same line",
+   "profit_pct": 2.86,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "Over 6.5",
+     "book": "bet365",
+     "price": 123.0,
+     "stake_share": 0.4612
+    },
+    {
+     "lab": "Under 6.5",
+     "book": "BetMGM",
+     "price": -110.0,
+     "stake_share": 0.5388
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_CIN_CLE",
+   "game": "CIN at CLE",
+   "start": "2026-12-06T18:00Z",
+   "mk": "ml",
+   "kind": "same line",
+   "profit_pct": 0.33,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "CLE ML",
+     "book": "BetRivers",
+     "price": 295.0,
+     "stake_share": 0.254
+    },
+    {
+     "lab": "CIN ML",
+     "book": "FanDuel",
+     "price": -290.0,
+     "stake_share": 0.746
+    }
+   ]
+  }
+ ],
+ "middles": [],
+ "own_middles": [
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_CIN_CLE",
+   "game": "CIN at CLE",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "kind": "opener",
+   "no_lose": false,
+   "lo": 42.5,
+   "hi": 47.5,
+   "window": [
+    43,
+    47
+   ],
+   "p_middle": 0.1493,
+   "p_push": 0.0,
+   "held": {
+    "lab": "Under 47.5",
+    "price": -110.0,
+    "book": "bet365",
+    "since": "2026-11-25 10:47:04.446029+00:00"
+   },
+   "add": {
+    "lab": "Over 42.5",
+    "book": "BetRivers",
+    "price": -119.0,
+    "stake_per_100_held": 103.74
+   },
+   "add_ev_per_100_held": -4.25,
+   "worst_per_100_held": -12.83,
+   "hit_per_100_held": 178.08
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020440",
+   "game": "COL at BOS",
+   "start": "2026-12-02T01:00Z",
+   "mk": "total",
+   "kind": "opener",
+   "no_lose": false,
+   "lo": 5.5,
+   "hi": 6.5,
+   "window": [
+    6,
+    6
+   ],
+   "p_middle": 0.1145,
+   "p_push": 0.0,
+   "held": {
+    "lab": "Under 6.5",
+    "price": -130.0,
+    "book": "DraftKings",
+    "since": "2026-11-30 16:53:56.113275+00:00"
+   },
+   "add": {
+    "lab": "Over 5.5",
+    "book": "FanDuel",
+    "price": -124.0,
+    "stake_per_100_held": 97.94
+   },
+   "add_ev_per_100_held": -1.92,
+   "worst_per_100_held": -21.02,
+   "hit_per_100_held": 155.91
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020445",
+   "game": "TBL at MTL",
+   "start": "2026-12-03T00:30Z",
+   "mk": "total",
+   "kind": "opener",
+   "no_lose": false,
+   "lo": 5.5,
+   "hi": 6.5,
+   "window": [
+    6,
+    6
+   ],
+   "p_middle": 0.1145,
+   "p_push": 0.0,
+   "held": {
+    "lab": "Under 6.5",
+    "price": -139.0,
+    "book": "Caesars",
+    "since": "2026-12-01 16:13:18.441637+00:00"
+   },
+   "add": {
+    "lab": "Over 5.5",
+    "book": "bet365",
+    "price": -127.0,
+    "stake_per_100_held": 96.2
+   },
+   "add_ev_per_100_held": -2.32,
+   "worst_per_100_held": -24.25,
+   "hit_per_100_held": 147.69
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020444",
+   "game": "VGK at LAK",
+   "start": "2026-12-02T03:00Z",
+   "mk": "total",
+   "kind": "opener",
+   "no_lose": false,
+   "lo": 5.5,
+   "hi": 6.5,
+   "window": [
+    6,
+    6
+   ],
+   "p_middle": 0.1141,
+   "p_push": 0.0,
+   "held": {
+    "lab": "Under 6.5",
+    "price": -137.0,
+    "book": "Caesars",
+    "since": "2026-11-30 17:21:16.436210+00:00"
+   },
+   "add": {
+    "lab": "Over 5.5",
+    "book": "bet365",
+    "price": -140.0,
+    "stake_per_100_held": 100.91
+   },
+   "add_ev_per_100_held": -3.68,
+   "worst_per_100_held": -27.92,
+   "hit_per_100_held": 145.07
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_GB_NO",
+   "game": "GB at NO",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "kind": "opener",
+   "no_lose": false,
+   "lo": -8.5,
+   "hi": -5.5,
+   "window": [
+    -8,
+    -6
+   ],
+   "p_middle": 0.1034,
+   "p_push": 0.0,
+   "held": {
+    "lab": "GB -5.5",
+    "price": -109.0,
+    "book": "bet365",
+    "since": "2026-11-25 10:47:06.332807+00:00"
+   },
+   "add": {
+    "lab": "NO +8.5",
+    "book": "BetRivers",
+    "price": -137.0,
+    "stake_per_100_held": 110.84
+   },
+   "add_ev_per_100_held": -5.7,
+   "worst_per_100_held": -19.1,
+   "hit_per_100_held": 172.65
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_DET_ATL",
+   "game": "DET at ATL",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "kind": "opener",
+   "no_lose": false,
+   "lo": 50.5,
+   "hi": 54.5,
+   "window": [
+    51,
+    54
+   ],
+   "p_middle": 0.1024,
+   "p_push": 0.0,
+   "held": {
+    "lab": "Over 50.5",
+    "price": -110.0,
+    "book": "BetMGM",
+    "since": "2026-11-29 22:41:30.247947+00:00"
+   },
+   "add": {
+    "lab": "Under 54.5",
+    "book": "DraftKings",
+    "price": -109.0,
+    "stake_per_100_held": 99.57
+   },
+   "add_ev_per_100_held": -4.11,
+   "worst_per_100_held": -8.66,
+   "hit_per_100_held": 182.25
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_KC_LA",
+   "game": "KC at LA",
+   "start": "2026-12-04T01:15Z",
+   "mk": "total",
+   "kind": "opener",
+   "no_lose": false,
+   "lo": 42.5,
+   "hi": 45.5,
+   "window": [
+    43,
+    45
+   ],
+   "p_middle": 0.0974,
+   "p_push": 0.0,
+   "held": {
+    "lab": "Under 45.5",
+    "price": -108.0,
+    "book": "bet365",
+    "since": "2026-11-25 10:47:09.563117+00:00"
+   },
+   "add": {
+    "lab": "Over 42.5",
+    "book": "BetMGM",
+    "price": -112.0,
+    "stake_per_100_held": 101.75
+   },
+   "add_ev_per_100_held": -3.36,
+   "worst_per_100_held": -9.15,
+   "hit_per_100_held": 183.44
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_LAC_TB",
+   "game": "LAC at TB",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "kind": "opener",
+   "no_lose": false,
+   "lo": 5.5,
+   "hi": 7.5,
+   "window": [
+    6,
+    7
+   ],
+   "p_middle": 0.0951,
+   "p_push": 0.0,
+   "held": {
+    "lab": "TB -5.5",
+    "price": -113.0,
+    "book": "bet365",
+    "since": "2026-11-25 10:47:09.781278+00:00"
+   },
+   "add": {
+    "lab": "LAC +7.5",
+    "book": "BetRivers",
+    "price": -125.0,
+    "stake_per_100_held": 104.72
+   },
+   "add_ev_per_100_held": -5.51,
+   "worst_per_100_held": -16.22,
+   "hit_per_100_held": 172.27
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_WAS_TEN",
+   "game": "WAS at TEN",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "kind": "opener",
+   "no_lose": false,
+   "lo": 45.5,
+   "hi": 49.0,
+   "window": [
+    46,
+    48
+   ],
+   "p_middle": 0.0901,
+   "p_push": 0.0216,
+   "held": {
+    "lab": "Under 49",
+    "price": -108.0,
+    "book": "BetMGM",
+    "since": "2026-11-29 22:46:06.445752+00:00"
+   },
+   "add": {
+    "lab": "Over 45.5",
+    "book": "Caesars",
+    "price": -109.0,
+    "stake_per_100_held": 100.44
+   },
+   "add_ev_per_100_held": -4.15,
+   "worst_per_100_held": -7.85,
+   "hit_per_100_held": 184.74
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_MIA_DEN",
+   "game": "MIA at DEN",
+   "start": "2026-12-06T21:05Z",
+   "mk": "total",
+   "kind": "opener",
+   "no_lose": false,
+   "lo": 35.5,
+   "hi": 38.0,
+   "window": [
+    36,
+    37
+   ],
+   "p_middle": 0.064,
+   "p_push": 0.0233,
+   "held": {
+    "lab": "Under 38",
+    "price": -108.0,
+    "book": "BetMGM",
+    "since": "2026-11-29 22:45:35.470544+00:00"
+   },
+   "add": {
+    "lab": "Over 35.5",
+    "book": "BetRivers",
+    "price": -114.0,
+    "stake_per_100_held": 102.6
+   },
+   "add_ev_per_100_held": -4.63,
+   "worst_per_100_held": -10.0,
+   "hit_per_100_held": 182.59
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_GB_NO",
+   "game": "GB at NO",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "kind": "opener",
+   "no_lose": false,
+   "lo": 43.5,
+   "hi": 45.5,
+   "window": [
+    44,
+    45
+   ],
+   "p_middle": 0.0637,
+   "p_push": 0.0,
+   "held": {
+    "lab": "Under 45.5",
+    "price": -106.0,
+    "book": "bet365",
+    "since": "2026-11-25 10:47:06.422385+00:00"
+   },
+   "add": {
+    "lab": "Over 43.5",
+    "book": "FanDuel",
+    "price": -105.0,
+    "stake_per_100_held": 99.54
+   },
+   "add_ev_per_100_held": -2.79,
+   "worst_per_100_held": -5.2,
+   "hit_per_100_held": 189.14
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_SF_NYG",
+   "game": "SF at NYG",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "kind": "opener",
+   "no_lose": false,
+   "lo": 45.5,
+   "hi": 47.5,
+   "window": [
+    46,
+    47
+   ],
+   "p_middle": 0.0574,
+   "p_push": 0.0,
+   "held": {
+    "lab": "Under 47.5",
+    "price": -108.0,
+    "book": "bet365",
+    "since": "2026-11-25 10:47:17.169978+00:00"
+   },
+   "add": {
+    "lab": "Over 45.5",
+    "book": "Caesars",
+    "price": -115.0,
+    "stake_per_100_held": 103.01
+   },
+   "add_ev_per_100_held": -4.35,
+   "worst_per_100_held": -10.42,
+   "hit_per_100_held": 182.17
+  }
+ ],
+ "markets": [
+  {
+   "sport": "nba",
+   "game_id": "401910070",
+   "game": "ATL at MIA",
+   "start": "2026-12-02T00:30Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "MIA ML",
+     "fair": 0.5776,
+     "books": {
+      "DraftKings": -146.0,
+      "FanDuel": -152.0,
+      "BetMGM": -155.0,
+      "Caesars": -145.0,
+      "BetRivers": -159.0,
+      "bet365": -153.0,
+      "Fanatics": -150.0
+     }
+    },
+    {
+     "lab": "ATL ML",
+     "fair": 0.4224,
+     "books": {
+      "DraftKings": 123.0,
+      "FanDuel": 128.0,
+      "BetMGM": 125.0,
+      "Caesars": 122.0,
+      "BetRivers": 128.0,
+      "bet365": 128.0,
+      "Fanatics": 125.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910070",
+   "game": "ATL at MIA",
+   "start": "2026-12-02T00:30Z",
+   "mk": "spread",
+   "line": -3.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "MIA -3.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -106.0,
+      "FanDuel": -105.0,
+      "BetMGM": -105.0,
+      "Caesars": -104.0,
+      "BetRivers": -109.0,
+      "bet365": -105.0
+     }
+    },
+    {
+     "lab": "ATL +3.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -114.0,
+      "FanDuel": -115.0,
+      "BetMGM": -115.0,
+      "Caesars": -117.0,
+      "BetRivers": -113.0,
+      "bet365": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910070",
+   "game": "ATL at MIA",
+   "start": "2026-12-02T00:30Z",
+   "mk": "total",
+   "line": 235.5,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 235.5",
+     "fair": 0.5087,
+     "books": {
+      "DraftKings": -114.0,
+      "Caesars": -114.0,
+      "BetRivers": -113.0
+     }
+    },
+    {
+     "lab": "Under 235.5",
+     "fair": 0.4913,
+     "books": {
+      "DraftKings": -106.0,
+      "Caesars": -106.0,
+      "BetRivers": -108.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910070",
+   "game": "ATL at MIA",
+   "start": "2026-12-02T00:30Z",
+   "mk": "total",
+   "line": 236.5,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 236.5",
+     "fair": 0.4892,
+     "books": {
+      "FanDuel": -106.0,
+      "bet365": -104.0
+     }
+    },
+    {
+     "lab": "Under 236.5",
+     "fair": 0.5108,
+     "books": {
+      "FanDuel": -114.0,
+      "bet365": -116.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910070",
+   "game": "ATL at MIA",
+   "start": "2026-12-02T00:30Z",
+   "mk": "spread",
+   "line": -3.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "MIA -3",
+     "fair": 0.5,
+     "books": {
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "ATL +3",
+     "fair": 0.5,
+     "books": {
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910070",
+   "game": "ATL at MIA",
+   "start": "2026-12-02T00:30Z",
+   "mk": "total",
+   "line": 236.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 236",
+     "fair": 0.5,
+     "books": {
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 236",
+     "fair": 0.5,
+     "books": {
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910070",
+   "game": "ATL at MIA",
+   "start": "2026-12-02T00:30Z",
+   "mk": "spread",
+   "line": -2.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "MIA -2.5",
+     "fair": 0.5134,
+     "books": {
+      "BetRivers": -114.0
+     }
+    },
+    {
+     "lab": "ATL +2.5",
+     "fair": 0.4866,
+     "books": {
+      "BetRivers": -102.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910071",
+   "game": "NY at CHI",
+   "start": "2026-12-02T01:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "CHI ML",
+     "fair": 0.2672,
+     "books": {
+      "DraftKings": 261.0,
+      "FanDuel": 265.0,
+      "BetMGM": 260.0,
+      "Caesars": 240.0,
+      "BetRivers": 235.0,
+      "bet365": 260.0,
+      "Fanatics": 250.0
+     }
+    },
+    {
+     "lab": "NY ML",
+     "fair": 0.7328,
+     "books": {
+      "DraftKings": -324.0,
+      "FanDuel": -330.0,
+      "BetMGM": -325.0,
+      "Caesars": -305.0,
+      "BetRivers": -305.0,
+      "bet365": -320.0,
+      "Fanatics": -320.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910071",
+   "game": "NY at CHI",
+   "start": "2026-12-02T01:00Z",
+   "mk": "spread",
+   "line": 7.5,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "CHI +7.5",
+     "fair": 0.4962,
+     "books": {
+      "DraftKings": -104.0,
+      "BetRivers": -114.0
+     }
+    },
+    {
+     "lab": "NY -7.5",
+     "fair": 0.5038,
+     "books": {
+      "DraftKings": -117.0,
+      "BetRivers": -108.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910071",
+   "game": "NY at CHI",
+   "start": "2026-12-02T01:00Z",
+   "mk": "total",
+   "line": 220.5,
+   "n_books": 5,
+   "sides": [
+    {
+     "lab": "Over 220.5",
+     "fair": 0.5032,
+     "books": {
+      "DraftKings": -112.0,
+      "FanDuel": -110.0,
+      "Caesars": -115.0,
+      "BetRivers": -113.0,
+      "bet365": -111.0
+     }
+    },
+    {
+     "lab": "Under 220.5",
+     "fair": 0.4968,
+     "books": {
+      "DraftKings": -107.0,
+      "FanDuel": -110.0,
+      "Caesars": -105.0,
+      "BetRivers": -110.0,
+      "bet365": -109.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910071",
+   "game": "NY at CHI",
+   "start": "2026-12-02T01:00Z",
+   "mk": "spread",
+   "line": 8.5,
+   "n_books": 4,
+   "sides": [
+    {
+     "lab": "CHI +8.5",
+     "fair": 0.5103,
+     "books": {
+      "FanDuel": -115.0,
+      "BetMGM": -115.0,
+      "bet365": -113.0,
+      "BetRivers": -114.0
+     }
+    },
+    {
+     "lab": "NY -8.5",
+     "fair": 0.4897,
+     "books": {
+      "FanDuel": -105.0,
+      "BetMGM": -105.0,
+      "bet365": -107.0,
+      "BetRivers": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910071",
+   "game": "NY at CHI",
+   "start": "2026-12-02T01:00Z",
+   "mk": "spread",
+   "line": 8.0,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "CHI +8",
+     "fair": 0.5,
+     "books": {
+      "Caesars": -110.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "NY -8",
+     "fair": 0.5,
+     "books": {
+      "Caesars": -110.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910071",
+   "game": "NY at CHI",
+   "start": "2026-12-02T01:00Z",
+   "mk": "total",
+   "line": 221.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 221",
+     "fair": 0.5,
+     "books": {
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 221",
+     "fair": 0.5,
+     "books": {
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910072",
+   "game": "TOR at HOU",
+   "start": "2026-12-02T01:30Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "HOU ML",
+     "fair": 0.6581,
+     "books": {
+      "DraftKings": -217.0,
+      "FanDuel": -210.0,
+      "BetMGM": -220.0,
+      "Caesars": -225.0,
+      "BetRivers": -235.0,
+      "bet365": -220.0,
+      "Fanatics": -220.0
+     }
+    },
+    {
+     "lab": "TOR ML",
+     "fair": 0.3419,
+     "books": {
+      "DraftKings": 180.0,
+      "FanDuel": 176.0,
+      "BetMGM": 180.0,
+      "Caesars": 185.0,
+      "BetRivers": 185.0,
+      "bet365": 180.0,
+      "Fanatics": 180.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910072",
+   "game": "TOR at HOU",
+   "start": "2026-12-02T01:30Z",
+   "mk": "spread",
+   "line": -5.5,
+   "n_books": 5,
+   "sides": [
+    {
+     "lab": "HOU -5.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -115.0,
+      "FanDuel": -114.0,
+      "BetMGM": -118.0,
+      "BetRivers": -117.0,
+      "bet365": -114.0
+     }
+    },
+    {
+     "lab": "TOR +5.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -105.0,
+      "FanDuel": -106.0,
+      "BetMGM": -102.0,
+      "BetRivers": -106.0,
+      "bet365": -106.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910072",
+   "game": "TOR at HOU",
+   "start": "2026-12-02T01:30Z",
+   "mk": "total",
+   "line": 215.5,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 215.5",
+     "fair": 0.4914,
+     "books": {
+      "DraftKings": -105.0,
+      "BetRivers": -108.0
+     }
+    },
+    {
+     "lab": "Under 215.5",
+     "fair": 0.5086,
+     "books": {
+      "DraftKings": -115.0,
+      "BetRivers": -114.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910072",
+   "game": "TOR at HOU",
+   "start": "2026-12-02T01:30Z",
+   "mk": "total",
+   "line": 214.5,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 214.5",
+     "fair": 0.4957,
+     "books": {
+      "FanDuel": -108.0,
+      "bet365": -110.0,
+      "BetRivers": -106.0
+     }
+    },
+    {
+     "lab": "Under 214.5",
+     "fair": 0.5043,
+     "books": {
+      "FanDuel": -112.0,
+      "bet365": -110.0,
+      "BetRivers": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910072",
+   "game": "TOR at HOU",
+   "start": "2026-12-02T01:30Z",
+   "mk": "spread",
+   "line": -6.0,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "HOU -6",
+     "fair": 0.4946,
+     "books": {
+      "Caesars": -105.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "TOR +6",
+     "fair": 0.5054,
+     "books": {
+      "Caesars": -115.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910072",
+   "game": "TOR at HOU",
+   "start": "2026-12-02T01:30Z",
+   "mk": "total",
+   "line": 214.0,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 214",
+     "fair": 0.5,
+     "books": {
+      "Caesars": -110.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 214",
+     "fair": 0.5,
+     "books": {
+      "Caesars": -110.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910072",
+   "game": "TOR at HOU",
+   "start": "2026-12-02T01:30Z",
+   "mk": "spread",
+   "line": -6.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "HOU -6.5",
+     "fair": 0.4866,
+     "books": {
+      "BetRivers": -102.0
+     }
+    },
+    {
+     "lab": "TOR +6.5",
+     "fair": 0.5134,
+     "books": {
+      "BetRivers": -114.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910073",
+   "game": "LAC at PHX",
+   "start": "2026-12-02T02:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "PHX ML",
+     "fair": 0.6854,
+     "books": {
+      "DraftKings": -249.0,
+      "FanDuel": -250.0,
+      "BetMGM": -250.0,
+      "Caesars": -250.0,
+      "BetRivers": -265.0,
+      "bet365": -260.0,
+      "Fanatics": -245.0
+     }
+    },
+    {
+     "lab": "LAC ML",
+     "fair": 0.3146,
+     "books": {
+      "DraftKings": 205.0,
+      "FanDuel": 205.0,
+      "BetMGM": 200.0,
+      "Caesars": 205.0,
+      "BetRivers": 210.0,
+      "bet365": 210.0,
+      "Fanatics": 200.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910073",
+   "game": "LAC at PHX",
+   "start": "2026-12-02T02:00Z",
+   "mk": "spread",
+   "line": -6.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "PHX -6.5",
+     "fair": 0.5032,
+     "books": {
+      "DraftKings": -109.0,
+      "FanDuel": -118.0,
+      "BetMGM": -110.0,
+      "BetRivers": -115.0,
+      "bet365": -113.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "LAC +6.5",
+     "fair": 0.4968,
+     "books": {
+      "DraftKings": -111.0,
+      "FanDuel": -104.0,
+      "BetMGM": -110.0,
+      "BetRivers": -105.0,
+      "bet365": -107.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910073",
+   "game": "LAC at PHX",
+   "start": "2026-12-02T02:00Z",
+   "mk": "total",
+   "line": 222.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "Over 222.5",
+     "fair": 0.4918,
+     "books": {
+      "DraftKings": -108.0,
+      "FanDuel": -105.0,
+      "Caesars": -105.0,
+      "bet365": -107.0,
+      "Fanatics": -110.0,
+      "BetRivers": -105.0
+     }
+    },
+    {
+     "lab": "Under 222.5",
+     "fair": 0.5082,
+     "books": {
+      "DraftKings": -112.0,
+      "FanDuel": -115.0,
+      "Caesars": -115.0,
+      "bet365": -113.0,
+      "Fanatics": -110.0,
+      "BetRivers": -114.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910073",
+   "game": "LAC at PHX",
+   "start": "2026-12-02T02:00Z",
+   "mk": "spread",
+   "line": -7.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "PHX -7",
+     "fair": 0.5,
+     "books": {
+      "Caesars": -110.0
+     }
+    },
+    {
+     "lab": "LAC +7",
+     "fair": 0.5,
+     "books": {
+      "Caesars": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910073",
+   "game": "LAC at PHX",
+   "start": "2026-12-02T02:00Z",
+   "mk": "total",
+   "line": 221.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 221.5",
+     "fair": 0.5021,
+     "books": {
+      "BetRivers": -112.0
+     }
+    },
+    {
+     "lab": "Under 221.5",
+     "fair": 0.4979,
+     "books": {
+      "BetRivers": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910075",
+   "game": "UTAH at GS",
+   "start": "2026-12-02T03:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "GS ML",
+     "fair": 0.6265,
+     "books": {
+      "DraftKings": -191.0,
+      "FanDuel": -184.0,
+      "BetMGM": -190.0,
+      "Caesars": -190.0,
+      "BetRivers": -200.0,
+      "bet365": -192.0,
+      "Fanatics": -190.0
+     }
+    },
+    {
+     "lab": "UTAH ML",
+     "fair": 0.3735,
+     "books": {
+      "DraftKings": 160.0,
+      "FanDuel": 154.0,
+      "BetMGM": 155.0,
+      "Caesars": 156.0,
+      "BetRivers": 155.0,
+      "bet365": 161.0,
+      "Fanatics": 155.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910075",
+   "game": "UTAH at GS",
+   "start": "2026-12-02T03:00Z",
+   "mk": "spread",
+   "line": -4.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "GS -4.5",
+     "fair": 0.4957,
+     "books": {
+      "DraftKings": -108.0,
+      "FanDuel": -108.0,
+      "BetMGM": -105.0,
+      "Caesars": -112.0,
+      "BetRivers": -114.0,
+      "bet365": -106.0,
+      "Fanatics": -105.0
+     }
+    },
+    {
+     "lab": "UTAH +4.5",
+     "fair": 0.5043,
+     "books": {
+      "DraftKings": -112.0,
+      "FanDuel": -112.0,
+      "BetMGM": -115.0,
+      "Caesars": -110.0,
+      "BetRivers": -108.0,
+      "bet365": -114.0,
+      "Fanatics": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910075",
+   "game": "UTAH at GS",
+   "start": "2026-12-02T03:00Z",
+   "mk": "total",
+   "line": 216.5,
+   "n_books": 4,
+   "sides": [
+    {
+     "lab": "Over 216.5",
+     "fair": 0.4935,
+     "books": {
+      "DraftKings": -107.0,
+      "Caesars": -105.0,
+      "bet365": -107.0,
+      "BetRivers": -106.0
+     }
+    },
+    {
+     "lab": "Under 216.5",
+     "fair": 0.5065,
+     "books": {
+      "DraftKings": -113.0,
+      "Caesars": -118.0,
+      "bet365": -113.0,
+      "BetRivers": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910075",
+   "game": "UTAH at GS",
+   "start": "2026-12-02T03:00Z",
+   "mk": "total",
+   "line": 215.5,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 215.5",
+     "fair": 0.4967,
+     "books": {
+      "FanDuel": -106.0,
+      "BetRivers": -112.0
+     }
+    },
+    {
+     "lab": "Under 215.5",
+     "fair": 0.5033,
+     "books": {
+      "FanDuel": -114.0,
+      "BetRivers": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910075",
+   "game": "UTAH at GS",
+   "start": "2026-12-02T03:00Z",
+   "mk": "total",
+   "line": 216.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 216",
+     "fair": 0.5,
+     "books": {
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 216",
+     "fair": 0.5,
+     "books": {
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910074",
+   "game": "MIN at POR",
+   "start": "2026-12-02T04:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "POR ML",
+     "fair": 0.5635,
+     "books": {
+      "DraftKings": -142.0,
+      "FanDuel": -142.0,
+      "BetMGM": -145.0,
+      "Caesars": -145.0,
+      "BetRivers": -139.0,
+      "bet365": -142.0,
+      "Fanatics": -140.0
+     }
+    },
+    {
+     "lab": "MIN ML",
+     "fair": 0.4365,
+     "books": {
+      "DraftKings": 120.0,
+      "FanDuel": 120.0,
+      "BetMGM": 118.0,
+      "Caesars": 122.0,
+      "BetRivers": 112.0,
+      "bet365": 121.0,
+      "Fanatics": 115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910074",
+   "game": "MIN at POR",
+   "start": "2026-12-02T04:00Z",
+   "mk": "spread",
+   "line": -2.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "POR -2.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -112.0,
+      "BetMGM": -110.0,
+      "Caesars": -115.0,
+      "BetRivers": -107.0,
+      "bet365": -111.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "MIN +2.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -108.0,
+      "BetMGM": -110.0,
+      "Caesars": -105.0,
+      "BetRivers": -115.0,
+      "bet365": -109.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910074",
+   "game": "MIN at POR",
+   "start": "2026-12-02T04:00Z",
+   "mk": "total",
+   "line": 217.5,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 217.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -105.0,
+      "bet365": -103.0,
+      "BetRivers": -106.0
+     }
+    },
+    {
+     "lab": "Under 217.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -115.0,
+      "bet365": -117.0,
+      "BetRivers": -111.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910074",
+   "game": "MIN at POR",
+   "start": "2026-12-02T04:00Z",
+   "mk": "total",
+   "line": 216.5,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 216.5",
+     "fair": 0.5043,
+     "books": {
+      "FanDuel": -112.0,
+      "BetMGM": -118.0,
+      "BetRivers": -108.0
+     }
+    },
+    {
+     "lab": "Under 216.5",
+     "fair": 0.4957,
+     "books": {
+      "FanDuel": -108.0,
+      "BetMGM": -110.0,
+      "BetRivers": -114.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401910074",
+   "game": "MIN at POR",
+   "start": "2026-12-02T04:00Z",
+   "mk": "total",
+   "line": 217.0,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 217",
+     "fair": 0.5,
+     "books": {
+      "Caesars": -110.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 217",
+     "fair": 0.5,
+     "books": {
+      "Caesars": -110.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020437",
+   "game": "SJS at NJD",
+   "start": "2026-12-02T00:30Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "NJD ML",
+     "fair": 0.6913,
+     "books": {
+      "DraftKings": -258.0,
+      "FanDuel": -250.0,
+      "BetMGM": -275.0,
+      "Caesars": -265.0,
+      "BetRivers": -286.0,
+      "bet365": -260.0,
+      "Fanatics": -260.0
+     }
+    },
+    {
+     "lab": "SJS ML",
+     "fair": 0.3087,
+     "books": {
+      "DraftKings": 210.0,
+      "FanDuel": 202.0,
+      "BetMGM": 220.0,
+      "Caesars": 215.0,
+      "BetRivers": 235.0,
+      "bet365": 210.0,
+      "Fanatics": 210.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020437",
+   "game": "SJS at NJD",
+   "start": "2026-12-02T00:30Z",
+   "mk": "spread",
+   "line": -1.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "NJD -1.5",
+     "fair": 0.4924,
+     "books": {
+      "DraftKings": -108.0,
+      "FanDuel": 102.0,
+      "BetMGM": -110.0,
+      "BetRivers": -113.0,
+      "bet365": -101.0,
+      "Fanatics": -105.0
+     }
+    },
+    {
+     "lab": "SJS +1.5",
+     "fair": 0.5076,
+     "books": {
+      "DraftKings": -112.0,
+      "FanDuel": -124.0,
+      "BetMGM": -110.0,
+      "BetRivers": -108.0,
+      "bet365": -119.0,
+      "Fanatics": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020437",
+   "game": "SJS at NJD",
+   "start": "2026-12-02T00:30Z",
+   "mk": "total",
+   "line": 6.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "Over 6.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -110.0,
+      "BetMGM": -110.0,
+      "Caesars": -117.0,
+      "BetRivers": -109.0,
+      "bet365": -110.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 6.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -110.0,
+      "BetMGM": -110.0,
+      "Caesars": -106.0,
+      "BetRivers": -114.0,
+      "bet365": -110.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020440",
+   "game": "COL at BOS",
+   "start": "2026-12-02T01:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "BOS ML",
+     "fair": 0.4783,
+     "books": {
+      "DraftKings": 100.0,
+      "FanDuel": -102.0,
+      "BetMGM": 100.0,
+      "Caesars": 104.0,
+      "BetRivers": -104.0,
+      "bet365": 101.0,
+      "Fanatics": 100.0
+     }
+    },
+    {
+     "lab": "COL ML",
+     "fair": 0.5217,
+     "books": {
+      "DraftKings": -120.0,
+      "FanDuel": -118.0,
+      "BetMGM": -120.0,
+      "Caesars": -124.0,
+      "BetRivers": -115.0,
+      "bet365": -121.0,
+      "Fanatics": -120.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020440",
+   "game": "COL at BOS",
+   "start": "2026-12-02T01:00Z",
+   "mk": "spread",
+   "line": 1.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "BOS +1.5",
+     "fair": 0.6842,
+     "books": {
+      "DraftKings": -245.0,
+      "FanDuel": -265.0,
+      "BetMGM": -250.0,
+      "BetRivers": -278.0,
+      "bet365": -250.0,
+      "Fanatics": -255.0
+     }
+    },
+    {
+     "lab": "COL -1.5",
+     "fair": 0.3158,
+     "books": {
+      "DraftKings": 200.0,
+      "FanDuel": 210.0,
+      "BetMGM": 200.0,
+      "BetRivers": 215.0,
+      "bet365": 205.0,
+      "Fanatics": 200.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020440",
+   "game": "COL at BOS",
+   "start": "2026-12-02T01:00Z",
+   "mk": "total",
+   "line": 5.5,
+   "n_books": 5,
+   "sides": [
+    {
+     "lab": "Over 5.5",
+     "fair": 0.5427,
+     "books": {
+      "DraftKings": -130.0,
+      "FanDuel": -124.0,
+      "BetRivers": -130.0,
+      "bet365": -132.0,
+      "Fanatics": -135.0
+     }
+    },
+    {
+     "lab": "Under 5.5",
+     "fair": 0.4573,
+     "books": {
+      "DraftKings": 110.0,
+      "FanDuel": 102.0,
+      "BetRivers": 107.0,
+      "bet365": 112.0,
+      "Fanatics": 110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020440",
+   "game": "COL at BOS",
+   "start": "2026-12-02T01:00Z",
+   "mk": "total",
+   "line": 6.0,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 6",
+     "fair": 0.4826,
+     "books": {
+      "BetMGM": -102.0,
+      "Caesars": -104.0,
+      "BetRivers": -102.0
+     }
+    },
+    {
+     "lab": "Under 6",
+     "fair": 0.5174,
+     "books": {
+      "BetMGM": -118.0,
+      "Caesars": -118.0,
+      "BetRivers": -118.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020441",
+   "game": "BUF at EDM",
+   "start": "2026-12-02T01:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "EDM ML",
+     "fair": 0.5653,
+     "books": {
+      "DraftKings": -142.0,
+      "FanDuel": -140.0,
+      "BetMGM": -145.0,
+      "Caesars": -143.0,
+      "BetRivers": -155.0,
+      "bet365": -142.0,
+      "Fanatics": -145.0
+     }
+    },
+    {
+     "lab": "BUF ML",
+     "fair": 0.4347,
+     "books": {
+      "DraftKings": 120.0,
+      "FanDuel": 116.0,
+      "BetMGM": 120.0,
+      "Caesars": 121.0,
+      "BetRivers": 130.0,
+      "bet365": 121.0,
+      "Fanatics": 120.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020441",
+   "game": "BUF at EDM",
+   "start": "2026-12-02T01:00Z",
+   "mk": "spread",
+   "line": -1.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "EDM -1.5",
+     "fair": 0.3526,
+     "books": {
+      "DraftKings": 170.0,
+      "FanDuel": 176.0,
+      "BetMGM": 170.0,
+      "BetRivers": 155.0,
+      "bet365": 175.0,
+      "Fanatics": 170.0
+     }
+    },
+    {
+     "lab": "BUF +1.5",
+     "fair": 0.6474,
+     "books": {
+      "DraftKings": -205.0,
+      "FanDuel": -220.0,
+      "BetMGM": -210.0,
+      "BetRivers": -195.0,
+      "bet365": -210.0,
+      "Fanatics": -215.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020441",
+   "game": "BUF at EDM",
+   "start": "2026-12-02T01:00Z",
+   "mk": "total",
+   "line": 6.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "Over 6.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -105.0,
+      "FanDuel": -102.0,
+      "BetMGM": -105.0,
+      "Caesars": -107.0,
+      "BetRivers": -112.0,
+      "bet365": -106.0,
+      "Fanatics": -105.0
+     }
+    },
+    {
+     "lab": "Under 6.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -115.0,
+      "FanDuel": -114.0,
+      "BetMGM": -115.0,
+      "Caesars": -115.0,
+      "BetRivers": -112.0,
+      "bet365": -114.0,
+      "Fanatics": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020442",
+   "game": "DAL at SEA",
+   "start": "2026-12-02T02:40Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "SEA ML",
+     "fair": 0.3648,
+     "books": {
+      "DraftKings": 160.0,
+      "FanDuel": 164.0,
+      "BetMGM": 165.0,
+      "Caesars": 165.0,
+      "BetRivers": 160.0,
+      "bet365": 163.0,
+      "Fanatics": 160.0
+     }
+    },
+    {
+     "lab": "DAL ML",
+     "fair": 0.6352,
+     "books": {
+      "DraftKings": -192.0,
+      "FanDuel": -200.0,
+      "BetMGM": -200.0,
+      "Caesars": -200.0,
+      "BetRivers": -195.0,
+      "bet365": -196.0,
+      "Fanatics": -195.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020442",
+   "game": "DAL at SEA",
+   "start": "2026-12-02T02:40Z",
+   "mk": "spread",
+   "line": 1.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "SEA +1.5",
+     "fair": 0.5926,
+     "books": {
+      "DraftKings": -170.0,
+      "FanDuel": -162.0,
+      "BetMGM": -160.0,
+      "BetRivers": -165.0,
+      "bet365": -165.0,
+      "Fanatics": -165.0
+     }
+    },
+    {
+     "lab": "DAL -1.5",
+     "fair": 0.4074,
+     "books": {
+      "DraftKings": 142.0,
+      "FanDuel": 132.0,
+      "BetMGM": 135.0,
+      "BetRivers": 132.0,
+      "bet365": 140.0,
+      "Fanatics": 135.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020442",
+   "game": "DAL at SEA",
+   "start": "2026-12-02T02:40Z",
+   "mk": "total",
+   "line": 5.5,
+   "n_books": 5,
+   "sides": [
+    {
+     "lab": "Over 5.5",
+     "fair": 0.5407,
+     "books": {
+      "DraftKings": -130.0,
+      "FanDuel": -130.0,
+      "BetRivers": -129.0,
+      "bet365": -129.0,
+      "Fanatics": -135.0
+     }
+    },
+    {
+     "lab": "Under 5.5",
+     "fair": 0.4593,
+     "books": {
+      "DraftKings": 110.0,
+      "FanDuel": 106.0,
+      "BetRivers": 104.0,
+      "bet365": 109.0,
+      "Fanatics": 110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020442",
+   "game": "DAL at SEA",
+   "start": "2026-12-02T02:40Z",
+   "mk": "total",
+   "line": 6.0,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 6",
+     "fair": 0.4826,
+     "books": {
+      "BetMGM": -102.0,
+      "Caesars": -105.0,
+      "BetRivers": -102.0
+     }
+    },
+    {
+     "lab": "Under 6",
+     "fair": 0.5174,
+     "books": {
+      "BetMGM": -118.0,
+      "Caesars": -117.0,
+      "BetRivers": -118.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020444",
+   "game": "VGK at LAK",
+   "start": "2026-12-02T03:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "LAK ML",
+     "fair": 0.4675,
+     "books": {
+      "DraftKings": 105.0,
+      "FanDuel": 102.0,
+      "BetMGM": 105.0,
+      "Caesars": 102.0,
+      "BetRivers": 108.0,
+      "bet365": 105.0,
+      "Fanatics": 105.0
+     }
+    },
+    {
+     "lab": "VGK ML",
+     "fair": 0.5325,
+     "books": {
+      "DraftKings": -125.0,
+      "FanDuel": -122.0,
+      "BetMGM": -125.0,
+      "Caesars": -125.0,
+      "BetRivers": -130.0,
+      "bet365": -125.0,
+      "Fanatics": -125.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020444",
+   "game": "VGK at LAK",
+   "start": "2026-12-02T03:00Z",
+   "mk": "spread",
+   "line": 1.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "LAK +1.5",
+     "fair": 0.6746,
+     "books": {
+      "DraftKings": -238.0,
+      "FanDuel": -250.0,
+      "BetMGM": -235.0,
+      "BetRivers": -245.0,
+      "bet365": -245.0,
+      "Fanatics": -240.0
+     }
+    },
+    {
+     "lab": "VGK -1.5",
+     "fair": 0.3254,
+     "books": {
+      "DraftKings": 195.0,
+      "FanDuel": 198.0,
+      "BetMGM": 195.0,
+      "BetRivers": 190.0,
+      "bet365": 200.0,
+      "Fanatics": 190.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020444",
+   "game": "VGK at LAK",
+   "start": "2026-12-02T03:00Z",
+   "mk": "total",
+   "line": 6.5,
+   "n_books": 4,
+   "sides": [
+    {
+     "lab": "Over 6.5",
+     "fair": 0.4505,
+     "books": {
+      "DraftKings": 120.0,
+      "FanDuel": 108.0,
+      "BetRivers": 112.0,
+      "Fanatics": 110.0
+     }
+    },
+    {
+     "lab": "Under 6.5",
+     "fair": 0.5495,
+     "books": {
+      "DraftKings": -142.0,
+      "FanDuel": -132.0,
+      "BetRivers": -139.0,
+      "Fanatics": -135.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020444",
+   "game": "VGK at LAK",
+   "start": "2026-12-02T03:00Z",
+   "mk": "total",
+   "line": 6.0,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 6",
+     "fair": 0.5085,
+     "books": {
+      "BetMGM": -115.0,
+      "Caesars": -115.0,
+      "BetRivers": -110.0
+     }
+    },
+    {
+     "lab": "Under 6",
+     "fair": 0.4915,
+     "books": {
+      "BetMGM": -105.0,
+      "Caesars": -107.0,
+      "BetRivers": -108.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020444",
+   "game": "VGK at LAK",
+   "start": "2026-12-02T03:00Z",
+   "mk": "total",
+   "line": 5.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 5.5",
+     "fair": 0.562,
+     "books": {
+      "bet365": -140.0
+     }
+    },
+    {
+     "lab": "Under 5.5",
+     "fair": 0.438,
+     "books": {
+      "bet365": 120.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020443",
+   "game": "MIN at ANA",
+   "start": "2026-12-02T03:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "ANA ML",
+     "fair": 0.4087,
+     "books": {
+      "DraftKings": 136.0,
+      "FanDuel": 134.0,
+      "BetMGM": 135.0,
+      "Caesars": 134.0,
+      "BetRivers": 138.0,
+      "bet365": 130.0,
+      "Fanatics": 135.0
+     }
+    },
+    {
+     "lab": "MIN ML",
+     "fair": 0.5913,
+     "books": {
+      "DraftKings": -162.0,
+      "FanDuel": -162.0,
+      "BetMGM": -160.0,
+      "Caesars": -159.0,
+      "BetRivers": -165.0,
+      "bet365": -157.0,
+      "Fanatics": -165.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020443",
+   "game": "MIN at ANA",
+   "start": "2026-12-02T03:00Z",
+   "mk": "spread",
+   "line": 1.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "ANA +1.5",
+     "fair": 0.6176,
+     "books": {
+      "DraftKings": -180.0,
+      "FanDuel": -188.0,
+      "BetMGM": -180.0,
+      "BetRivers": -180.0,
+      "bet365": -190.0,
+      "Fanatics": -185.0
+     }
+    },
+    {
+     "lab": "MIN -1.5",
+     "fair": 0.3824,
+     "books": {
+      "DraftKings": 150.0,
+      "FanDuel": 152.0,
+      "BetMGM": 150.0,
+      "BetRivers": 143.0,
+      "bet365": 160.0,
+      "Fanatics": 150.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020443",
+   "game": "MIN at ANA",
+   "start": "2026-12-02T03:00Z",
+   "mk": "total",
+   "line": 6.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "Over 6.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -105.0,
+      "FanDuel": -104.0,
+      "BetMGM": -105.0,
+      "Caesars": -112.0,
+      "BetRivers": -109.0,
+      "bet365": -105.0,
+      "Fanatics": -105.0
+     }
+    },
+    {
+     "lab": "Under 6.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -115.0,
+      "FanDuel": -118.0,
+      "BetMGM": -115.0,
+      "Caesars": -111.0,
+      "BetRivers": -114.0,
+      "bet365": -115.0,
+      "Fanatics": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020445",
+   "game": "TBL at MTL",
+   "start": "2026-12-03T00:30Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "MTL ML",
+     "fair": 0.5451,
+     "books": {
+      "DraftKings": -130.0,
+      "FanDuel": -134.0,
+      "BetMGM": -135.0,
+      "Caesars": -129.0,
+      "BetRivers": -130.0,
+      "bet365": -133.0,
+      "Fanatics": -130.0
+     }
+    },
+    {
+     "lab": "TBL ML",
+     "fair": 0.4549,
+     "books": {
+      "DraftKings": 110.0,
+      "FanDuel": 112.0,
+      "BetMGM": 110.0,
+      "Caesars": 109.0,
+      "BetRivers": 112.0,
+      "bet365": 113.0,
+      "Fanatics": 110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020445",
+   "game": "TBL at MTL",
+   "start": "2026-12-03T00:30Z",
+   "mk": "spread",
+   "line": -1.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "MTL -1.5",
+     "fair": 0.3289,
+     "books": {
+      "DraftKings": 195.0,
+      "FanDuel": 186.0,
+      "BetMGM": 180.0,
+      "BetRivers": 188.0,
+      "bet365": 195.0,
+      "Fanatics": 190.0
+     }
+    },
+    {
+     "lab": "TBL +1.5",
+     "fair": 0.6711,
+     "books": {
+      "DraftKings": -238.0,
+      "FanDuel": -235.0,
+      "BetMGM": -220.0,
+      "BetRivers": -240.0,
+      "bet365": -240.0,
+      "Fanatics": -240.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020445",
+   "game": "TBL at MTL",
+   "start": "2026-12-03T00:30Z",
+   "mk": "total",
+   "line": 5.5,
+   "n_books": 5,
+   "sides": [
+    {
+     "lab": "Over 5.5",
+     "fair": 0.546,
+     "books": {
+      "DraftKings": -130.0,
+      "FanDuel": -134.0,
+      "BetRivers": -137.0,
+      "bet365": -127.0,
+      "Fanatics": -135.0
+     }
+    },
+    {
+     "lab": "Under 5.5",
+     "fair": 0.454,
+     "books": {
+      "DraftKings": 110.0,
+      "FanDuel": 110.0,
+      "BetRivers": 112.0,
+      "bet365": 107.0,
+      "Fanatics": 110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020445",
+   "game": "TBL at MTL",
+   "start": "2026-12-03T00:30Z",
+   "mk": "total",
+   "line": 6.0,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 6",
+     "fair": 0.4914,
+     "books": {
+      "BetMGM": -105.0,
+      "Caesars": -108.0
+     }
+    },
+    {
+     "lab": "Under 6",
+     "fair": 0.5086,
+     "books": {
+      "BetMGM": -115.0,
+      "Caesars": -114.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020446",
+   "game": "PIT at STL",
+   "start": "2026-12-03T01:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "STL ML",
+     "fair": 0.5656,
+     "books": {
+      "DraftKings": -142.0,
+      "FanDuel": -152.0,
+      "BetMGM": -145.0,
+      "Caesars": -141.0,
+      "BetRivers": -148.0,
+      "bet365": -148.0,
+      "Fanatics": -145.0
+     }
+    },
+    {
+     "lab": "PIT ML",
+     "fair": 0.4344,
+     "books": {
+      "DraftKings": 120.0,
+      "FanDuel": 126.0,
+      "BetMGM": 120.0,
+      "Caesars": 120.0,
+      "BetRivers": 123.0,
+      "bet365": 124.0,
+      "Fanatics": 120.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020446",
+   "game": "PIT at STL",
+   "start": "2026-12-03T01:00Z",
+   "mk": "spread",
+   "line": -1.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "STL -1.5",
+     "fair": 0.3518,
+     "books": {
+      "DraftKings": 180.0,
+      "FanDuel": 168.0,
+      "BetMGM": 165.0,
+      "BetRivers": 170.0,
+      "bet365": 175.0,
+      "Fanatics": 170.0
+     }
+    },
+    {
+     "lab": "PIT +1.5",
+     "fair": 0.6482,
+     "books": {
+      "DraftKings": -218.0,
+      "FanDuel": -210.0,
+      "BetMGM": -200.0,
+      "BetRivers": -215.0,
+      "bet365": -210.0,
+      "Fanatics": -215.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020446",
+   "game": "PIT at STL",
+   "start": "2026-12-03T01:00Z",
+   "mk": "total",
+   "line": 6.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "Over 6.5",
+     "fair": 0.4913,
+     "books": {
+      "DraftKings": -108.0,
+      "FanDuel": -106.0,
+      "BetMGM": -110.0,
+      "Caesars": -109.0,
+      "BetRivers": -107.0,
+      "bet365": 123.0,
+      "Fanatics": -105.0
+     }
+    },
+    {
+     "lab": "Under 6.5",
+     "fair": 0.5087,
+     "books": {
+      "DraftKings": -112.0,
+      "FanDuel": -114.0,
+      "BetMGM": -110.0,
+      "Caesars": -113.0,
+      "BetRivers": -117.0,
+      "bet365": -146.0,
+      "Fanatics": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020447",
+   "game": "WPG at UTA",
+   "start": "2026-12-03T02:30Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "UTA ML",
+     "fair": 0.5522,
+     "books": {
+      "DraftKings": -135.0,
+      "FanDuel": -137.0,
+      "BetMGM": -135.0,
+      "Caesars": -136.0,
+      "BetRivers": -136.0,
+      "bet365": -136.0,
+      "Fanatics": -130.0
+     }
+    },
+    {
+     "lab": "WPG ML",
+     "fair": 0.4478,
+     "books": {
+      "DraftKings": 114.0,
+      "FanDuel": 114.0,
+      "BetMGM": 110.0,
+      "Caesars": 115.0,
+      "BetRivers": 114.0,
+      "bet365": 116.0,
+      "Fanatics": 110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020447",
+   "game": "WPG at UTA",
+   "start": "2026-12-03T02:30Z",
+   "mk": "spread",
+   "line": -1.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "UTA -1.5",
+     "fair": 0.3411,
+     "books": {
+      "DraftKings": 185.0,
+      "FanDuel": 176.0,
+      "BetMGM": 180.0,
+      "BetRivers": 180.0,
+      "bet365": 180.0,
+      "Fanatics": 180.0
+     }
+    },
+    {
+     "lab": "WPG +1.5",
+     "fair": 0.6589,
+     "books": {
+      "DraftKings": -225.0,
+      "FanDuel": -220.0,
+      "BetMGM": -220.0,
+      "BetRivers": -230.0,
+      "bet365": -220.0,
+      "Fanatics": -225.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020447",
+   "game": "WPG at UTA",
+   "start": "2026-12-03T02:30Z",
+   "mk": "total",
+   "line": 6.5,
+   "n_books": 5,
+   "sides": [
+    {
+     "lab": "Over 6.5",
+     "fair": 0.462,
+     "books": {
+      "DraftKings": 110.0,
+      "FanDuel": 106.0,
+      "BetRivers": -103.0,
+      "bet365": 109.0,
+      "Fanatics": 105.0
+     }
+    },
+    {
+     "lab": "Under 6.5",
+     "fair": 0.538,
+     "books": {
+      "DraftKings": -130.0,
+      "FanDuel": -130.0,
+      "BetRivers": -122.0,
+      "bet365": -129.0,
+      "Fanatics": -125.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020447",
+   "game": "WPG at UTA",
+   "start": "2026-12-03T02:30Z",
+   "mk": "total",
+   "line": 6.0,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 6",
+     "fair": 0.5239,
+     "books": {
+      "BetMGM": -118.0,
+      "Caesars": -124.0,
+      "BetRivers": -125.0
+     }
+    },
+    {
+     "lab": "Under 6",
+     "fair": 0.4761,
+     "books": {
+      "BetMGM": -102.0,
+      "Caesars": 101.0,
+      "BetRivers": -102.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_KC_LA",
+   "game": "KC at LA",
+   "start": "2026-12-04T01:15Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "LA ML",
+     "fair": 0.4532,
+     "books": {
+      "DraftKings": 108.0,
+      "FanDuel": 112.0,
+      "BetMGM": 110.0,
+      "Caesars": 114.0,
+      "BetRivers": 116.0,
+      "bet365": 111.0,
+      "Fanatics": 115.0
+     }
+    },
+    {
+     "lab": "KC ML",
+     "fair": 0.5468,
+     "books": {
+      "DraftKings": -128.0,
+      "FanDuel": -132.0,
+      "BetMGM": -135.0,
+      "Caesars": -136.0,
+      "BetRivers": -141.0,
+      "bet365": -131.0,
+      "Fanatics": -140.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_KC_LA",
+   "game": "KC at LA",
+   "start": "2026-12-04T01:15Z",
+   "mk": "spread",
+   "line": 2.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "LA +2.5",
+     "fair": 0.506,
+     "books": {
+      "DraftKings": -113.0,
+      "FanDuel": -115.0,
+      "Caesars": -114.0,
+      "BetRivers": -107.0,
+      "bet365": -112.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "KC -2.5",
+     "fair": 0.494,
+     "books": {
+      "DraftKings": -106.0,
+      "FanDuel": -105.0,
+      "Caesars": -105.0,
+      "BetRivers": -114.0,
+      "bet365": -108.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_KC_LA",
+   "game": "KC at LA",
+   "start": "2026-12-04T01:15Z",
+   "mk": "total",
+   "line": 42.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "Over 42.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -118.0,
+      "FanDuel": -115.0,
+      "BetMGM": -112.0,
+      "bet365": -115.0,
+      "Fanatics": -115.0,
+      "BetRivers": -118.0
+     }
+    },
+    {
+     "lab": "Under 42.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -102.0,
+      "FanDuel": -105.0,
+      "BetMGM": -105.0,
+      "bet365": -105.0,
+      "Fanatics": -105.0,
+      "BetRivers": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_KC_LA",
+   "game": "KC at LA",
+   "start": "2026-12-04T01:15Z",
+   "mk": "spread",
+   "line": 2.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "LA +2",
+     "fair": 0.4978,
+     "books": {
+      "BetMGM": -108.0
+     }
+    },
+    {
+     "lab": "KC -2",
+     "fair": 0.5022,
+     "books": {
+      "BetMGM": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_KC_LA",
+   "game": "KC at LA",
+   "start": "2026-12-04T01:15Z",
+   "mk": "total",
+   "line": 43.0,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 43",
+     "fair": 0.4968,
+     "books": {
+      "Caesars": -110.0,
+      "BetRivers": -107.0
+     }
+    },
+    {
+     "lab": "Under 43",
+     "fair": 0.5032,
+     "books": {
+      "Caesars": -109.0,
+      "BetRivers": -114.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_LAC_TB",
+   "game": "LAC at TB",
+   "start": "2026-12-06T18:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "TB ML",
+     "fair": 0.7472,
+     "books": {
+      "DraftKings": -379.0,
+      "FanDuel": -350.0,
+      "BetMGM": -350.0,
+      "Caesars": -360.0,
+      "BetRivers": -345.0,
+      "bet365": -360.0,
+      "Fanatics": -340.0
+     }
+    },
+    {
+     "lab": "LAC ML",
+     "fair": 0.2528,
+     "books": {
+      "DraftKings": 301.0,
+      "FanDuel": 280.0,
+      "BetMGM": 270.0,
+      "Caesars": 285.0,
+      "BetRivers": 260.0,
+      "bet365": 280.0,
+      "Fanatics": 265.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_LAC_TB",
+   "game": "LAC at TB",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": -7.0,
+   "n_books": 4,
+   "sides": [
+    {
+     "lab": "TB -7",
+     "fair": 0.5011,
+     "books": {
+      "DraftKings": -112.0,
+      "BetMGM": -110.0,
+      "Caesars": -109.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "LAC +7",
+     "fair": 0.4989,
+     "books": {
+      "DraftKings": -107.0,
+      "BetMGM": -108.0,
+      "Caesars": -110.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_LAC_TB",
+   "game": "LAC at TB",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 40.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "Over 40.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -110.0,
+      "BetMGM": -108.0,
+      "Caesars": -109.0,
+      "BetRivers": -112.0,
+      "bet365": -110.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 40.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -109.0,
+      "FanDuel": -110.0,
+      "BetMGM": -110.0,
+      "Caesars": -110.0,
+      "BetRivers": -110.0,
+      "bet365": -110.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_LAC_TB",
+   "game": "LAC at TB",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": -6.5,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "TB -6.5",
+     "fair": 0.5217,
+     "books": {
+      "FanDuel": -120.0,
+      "BetRivers": -121.0,
+      "bet365": -124.0
+     }
+    },
+    {
+     "lab": "LAC +6.5",
+     "fair": 0.4783,
+     "books": {
+      "FanDuel": -100.0,
+      "BetRivers": -103.0,
+      "bet365": 104.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_LAC_TB",
+   "game": "LAC at TB",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": -7.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "TB -7.5",
+     "fair": 0.4737,
+     "books": {
+      "BetRivers": -100.0
+     }
+    },
+    {
+     "lab": "LAC +7.5",
+     "fair": 0.5263,
+     "books": {
+      "BetRivers": -125.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_WAS_TEN",
+   "game": "WAS at TEN",
+   "start": "2026-12-06T18:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "TEN ML",
+     "fair": 0.3087,
+     "books": {
+      "DraftKings": 212.0,
+      "FanDuel": 215.0,
+      "BetMGM": 210.0,
+      "Caesars": 210.0,
+      "BetRivers": 205.0,
+      "bet365": 215.0,
+      "Fanatics": 210.0
+     }
+    },
+    {
+     "lab": "WAS ML",
+     "fair": 0.6913,
+     "books": {
+      "DraftKings": -258.0,
+      "FanDuel": -260.0,
+      "BetMGM": -250.0,
+      "Caesars": -260.0,
+      "BetRivers": -265.0,
+      "bet365": -265.0,
+      "Fanatics": -260.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_WAS_TEN",
+   "game": "WAS at TEN",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": 5.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "TEN +5.5",
+     "fair": 0.5011,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -115.0,
+      "BetMGM": -108.0,
+      "Caesars": -109.0,
+      "bet365": -112.0,
+      "Fanatics": -110.0,
+      "BetRivers": -111.0
+     }
+    },
+    {
+     "lab": "WAS -5.5",
+     "fair": 0.4989,
+     "books": {
+      "DraftKings": -109.0,
+      "FanDuel": -105.0,
+      "BetMGM": -110.0,
+      "Caesars": -110.0,
+      "bet365": -108.0,
+      "Fanatics": -110.0,
+      "BetRivers": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_WAS_TEN",
+   "game": "WAS at TEN",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 45.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "Over 45.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -113.0,
+      "FanDuel": -110.0,
+      "BetMGM": -110.0,
+      "Caesars": -109.0,
+      "BetRivers": -109.0,
+      "bet365": -110.0
+     }
+    },
+    {
+     "lab": "Under 45.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -106.0,
+      "FanDuel": -110.0,
+      "BetMGM": -108.0,
+      "Caesars": -110.0,
+      "BetRivers": -113.0,
+      "bet365": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_WAS_TEN",
+   "game": "WAS at TEN",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": 6.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "TEN +6.5",
+     "fair": 0.5236,
+     "books": {
+      "BetRivers": -122.0
+     }
+    },
+    {
+     "lab": "WAS -6.5",
+     "fair": 0.4764,
+     "books": {
+      "BetRivers": 100.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_WAS_TEN",
+   "game": "WAS at TEN",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 46.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 46",
+     "fair": 0.5,
+     "books": {
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 46",
+     "fair": 0.5,
+     "books": {
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_WAS_TEN",
+   "game": "WAS at TEN",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 46.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 46.5",
+     "fair": 0.4913,
+     "books": {
+      "BetRivers": -106.0
+     }
+    },
+    {
+     "lab": "Under 46.5",
+     "fair": 0.5087,
+     "books": {
+      "BetRivers": -114.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_CIN_CLE",
+   "game": "CIN at CLE",
+   "start": "2026-12-06T18:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "CLE ML",
+     "fair": 0.2742,
+     "books": {
+      "DraftKings": 249.0,
+      "FanDuel": 235.0,
+      "BetMGM": 250.0,
+      "Caesars": 260.0,
+      "BetRivers": 295.0,
+      "bet365": 250.0,
+      "Fanatics": 250.0
+     }
+    },
+    {
+     "lab": "CIN ML",
+     "fair": 0.7258,
+     "books": {
+      "DraftKings": -306.0,
+      "FanDuel": -290.0,
+      "BetMGM": -300.0,
+      "Caesars": -325.0,
+      "BetRivers": -375.0,
+      "bet365": -310.0,
+      "Fanatics": -320.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_CIN_CLE",
+   "game": "CIN at CLE",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": 6.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "CLE +6.5",
+     "fair": 0.4989,
+     "books": {
+      "DraftKings": -107.0,
+      "FanDuel": -110.0,
+      "BetMGM": -110.0,
+      "Caesars": -103.0,
+      "bet365": -107.0,
+      "Fanatics": -110.0,
+      "BetRivers": -110.0
+     }
+    },
+    {
+     "lab": "CIN -6.5",
+     "fair": 0.5011,
+     "books": {
+      "DraftKings": -112.0,
+      "FanDuel": -110.0,
+      "BetMGM": -110.0,
+      "Caesars": -117.0,
+      "bet365": -113.0,
+      "Fanatics": -110.0,
+      "BetRivers": -111.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_CIN_CLE",
+   "game": "CIN at CLE",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 43.5,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 43.5",
+     "fair": 0.4848,
+     "books": {
+      "DraftKings": -101.0,
+      "FanDuel": -105.0
+     }
+    },
+    {
+     "lab": "Under 43.5",
+     "fair": 0.5152,
+     "books": {
+      "DraftKings": -119.0,
+      "FanDuel": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_CIN_CLE",
+   "game": "CIN at CLE",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 43.0,
+   "n_books": 4,
+   "sides": [
+    {
+     "lab": "Over 43",
+     "fair": 0.5011,
+     "books": {
+      "BetMGM": -110.0,
+      "Caesars": -109.0,
+      "BetRivers": -113.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 43",
+     "fair": 0.4989,
+     "books": {
+      "BetMGM": -108.0,
+      "Caesars": -110.0,
+      "BetRivers": -108.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_CIN_CLE",
+   "game": "CIN at CLE",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": 7.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "CLE +7",
+     "fair": 0.4946,
+     "books": {
+      "BetRivers": -108.0
+     }
+    },
+    {
+     "lab": "CIN -7",
+     "fair": 0.5054,
+     "books": {
+      "BetRivers": -113.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_CIN_CLE",
+   "game": "CIN at CLE",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 42.5,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 42.5",
+     "fair": 0.5211,
+     "books": {
+      "bet365": -121.0,
+      "BetRivers": -119.0
+     }
+    },
+    {
+     "lab": "Under 42.5",
+     "fair": 0.4789,
+     "books": {
+      "bet365": 101.0,
+      "BetRivers": -102.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_DET_ATL",
+   "game": "DET at ATL",
+   "start": "2026-12-06T18:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "ATL ML",
+     "fair": 0.3146,
+     "books": {
+      "DraftKings": 216.0,
+      "FanDuel": 200.0,
+      "BetMGM": 200.0,
+      "Caesars": 205.0,
+      "BetRivers": 215.0,
+      "bet365": 205.0,
+      "Fanatics": 200.0
+     }
+    },
+    {
+     "lab": "DET ML",
+     "fair": 0.6854,
+     "books": {
+      "DraftKings": -264.0,
+      "FanDuel": -245.0,
+      "BetMGM": -250.0,
+      "Caesars": -250.0,
+      "BetRivers": -278.0,
+      "bet365": -250.0,
+      "Fanatics": -245.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_DET_ATL",
+   "game": "DET at ATL",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": 5.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "ATL +5.5",
+     "fair": 0.5022,
+     "books": {
+      "DraftKings": -109.0,
+      "FanDuel": -114.0,
+      "BetMGM": -110.0,
+      "Caesars": -114.0,
+      "BetRivers": -112.0,
+      "bet365": -111.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "DET -5.5",
+     "fair": 0.4978,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -106.0,
+      "BetMGM": -108.0,
+      "Caesars": -106.0,
+      "BetRivers": -110.0,
+      "bet365": -109.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_DET_ATL",
+   "game": "DET at ATL",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 54.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "Over 54.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -110.0,
+      "BetMGM": -108.0,
+      "Caesars": -104.0,
+      "bet365": -111.0,
+      "Fanatics": -110.0,
+      "BetRivers": -111.0
+     }
+    },
+    {
+     "lab": "Under 54.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -109.0,
+      "FanDuel": -110.0,
+      "BetMGM": -110.0,
+      "Caesars": -117.0,
+      "bet365": -109.0,
+      "Fanatics": -110.0,
+      "BetRivers": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_DET_ATL",
+   "game": "DET at ATL",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 53.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 53.5",
+     "fair": 0.5128,
+     "books": {
+      "BetRivers": -117.0
+     }
+    },
+    {
+     "lab": "Under 53.5",
+     "fair": 0.4872,
+     "books": {
+      "BetRivers": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_JAX_CHI",
+   "game": "JAX at CHI",
+   "start": "2026-12-06T18:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "CHI ML",
+     "fair": 0.6322,
+     "books": {
+      "DraftKings": -192.0,
+      "FanDuel": -196.0,
+      "BetMGM": -190.0,
+      "Caesars": -193.0,
+      "BetRivers": -195.0,
+      "bet365": -194.0,
+      "Fanatics": -195.0
+     }
+    },
+    {
+     "lab": "JAX ML",
+     "fair": 0.3678,
+     "books": {
+      "DraftKings": 161.0,
+      "FanDuel": 164.0,
+      "BetMGM": 160.0,
+      "Caesars": 161.0,
+      "BetRivers": 160.0,
+      "bet365": 162.0,
+      "Fanatics": 160.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_JAX_CHI",
+   "game": "JAX at CHI",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": -3.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "CHI -3.5",
+     "fair": 0.4978,
+     "books": {
+      "DraftKings": -107.0,
+      "FanDuel": -110.0,
+      "BetMGM": -108.0,
+      "Caesars": -109.0,
+      "BetRivers": -110.0,
+      "bet365": -107.0,
+      "Fanatics": -105.0
+     }
+    },
+    {
+     "lab": "JAX +3.5",
+     "fair": 0.5022,
+     "books": {
+      "DraftKings": -112.0,
+      "FanDuel": -110.0,
+      "BetMGM": -110.0,
+      "Caesars": -110.0,
+      "BetRivers": -108.0,
+      "bet365": -113.0,
+      "Fanatics": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_JAX_CHI",
+   "game": "JAX at CHI",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 46.5,
+   "n_books": 4,
+   "sides": [
+    {
+     "lab": "Over 46.5",
+     "fair": 0.5145,
+     "books": {
+      "DraftKings": -117.0,
+      "bet365": -117.0,
+      "Fanatics": -115.0,
+      "BetRivers": -118.0
+     }
+    },
+    {
+     "lab": "Under 46.5",
+     "fair": 0.4855,
+     "books": {
+      "DraftKings": -103.0,
+      "bet365": -103.0,
+      "Fanatics": -105.0,
+      "BetRivers": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_JAX_CHI",
+   "game": "JAX at CHI",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 47.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 47.5",
+     "fair": 0.4783,
+     "books": {
+      "FanDuel": -100.0
+     }
+    },
+    {
+     "lab": "Under 47.5",
+     "fair": 0.5217,
+     "books": {
+      "FanDuel": -120.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_JAX_CHI",
+   "game": "JAX at CHI",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 47.0,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 47",
+     "fair": 0.5,
+     "books": {
+      "BetMGM": -108.0,
+      "Caesars": -110.0,
+      "BetRivers": -114.0
+     }
+    },
+    {
+     "lab": "Under 47",
+     "fair": 0.5,
+     "books": {
+      "BetMGM": -110.0,
+      "Caesars": -110.0,
+      "BetRivers": -107.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_SF_NYG",
+   "game": "SF at NYG",
+   "start": "2026-12-06T18:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "NYG ML",
+     "fair": 0.2905,
+     "books": {
+      "DraftKings": 236.0,
+      "FanDuel": 230.0,
+      "BetMGM": 240.0,
+      "Caesars": 230.0,
+      "BetRivers": 225.0,
+      "bet365": 230.0,
+      "Fanatics": 230.0
+     }
+    },
+    {
+     "lab": "SF ML",
+     "fair": 0.7095,
+     "books": {
+      "DraftKings": -289.0,
+      "FanDuel": -280.0,
+      "BetMGM": -295.0,
+      "Caesars": -290.0,
+      "BetRivers": -278.0,
+      "bet365": -280.0,
+      "Fanatics": -285.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_SF_NYG",
+   "game": "SF at NYG",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": 6.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "NYG +6.5",
+     "fair": 0.5043,
+     "books": {
+      "DraftKings": -112.0,
+      "FanDuel": -115.0,
+      "BetMGM": -110.0,
+      "Caesars": -112.0,
+      "BetRivers": -112.0,
+      "bet365": -112.0,
+      "Fanatics": -115.0
+     }
+    },
+    {
+     "lab": "SF -6.5",
+     "fair": 0.4957,
+     "books": {
+      "DraftKings": -107.0,
+      "FanDuel": -105.0,
+      "BetMGM": -108.0,
+      "Caesars": -108.0,
+      "BetRivers": -109.0,
+      "bet365": -108.0,
+      "Fanatics": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_SF_NYG",
+   "game": "SF at NYG",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 46.5,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 46.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -104.0,
+      "FanDuel": -105.0,
+      "bet365": -105.0
+     }
+    },
+    {
+     "lab": "Under 46.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -115.0,
+      "FanDuel": -115.0,
+      "bet365": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_SF_NYG",
+   "game": "SF at NYG",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 46.0,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 46",
+     "fair": 0.4989,
+     "books": {
+      "BetMGM": -108.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 46",
+     "fair": 0.5011,
+     "books": {
+      "BetMGM": -110.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_SF_NYG",
+   "game": "SF at NYG",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 45.5,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 45.5",
+     "fair": 0.5123,
+     "books": {
+      "Caesars": -115.0,
+      "BetRivers": -118.0
+     }
+    },
+    {
+     "lab": "Under 45.5",
+     "fair": 0.4877,
+     "books": {
+      "Caesars": -105.0,
+      "BetRivers": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_GB_NO",
+   "game": "GB at NO",
+   "start": "2026-12-06T18:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "NO ML",
+     "fair": 0.2735,
+     "books": {
+      "DraftKings": 241.0,
+      "FanDuel": 260.0,
+      "BetMGM": 250.0,
+      "Caesars": 260.0,
+      "BetRivers": 245.0,
+      "bet365": 250.0,
+      "Fanatics": 250.0
+     }
+    },
+    {
+     "lab": "GB ML",
+     "fair": 0.7265,
+     "books": {
+      "DraftKings": -296.0,
+      "FanDuel": -320.0,
+      "BetMGM": -300.0,
+      "Caesars": -325.0,
+      "BetRivers": -335.0,
+      "bet365": -310.0,
+      "Fanatics": -320.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_GB_NO",
+   "game": "GB at NO",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": 6.5,
+   "n_books": 5,
+   "sides": [
+    {
+     "lab": "NO +6.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -109.0,
+      "BetMGM": -105.0,
+      "Caesars": -105.0,
+      "bet365": -105.0,
+      "Fanatics": -105.0
+     }
+    },
+    {
+     "lab": "GB -6.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -110.0,
+      "BetMGM": -112.0,
+      "Caesars": -115.0,
+      "bet365": -115.0,
+      "Fanatics": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_GB_NO",
+   "game": "GB at NO",
+   "start": "2026-12-06T18:00Z",
+   "mk": "total",
+   "line": 43.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "Over 43.5",
+     "fair": 0.4978,
+     "books": {
+      "DraftKings": -109.0,
+      "FanDuel": -105.0,
+      "BetMGM": -108.0,
+      "Caesars": -106.0,
+      "BetRivers": -113.0,
+      "bet365": -109.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 43.5",
+     "fair": 0.5022,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -115.0,
+      "BetMGM": -110.0,
+      "Caesars": -114.0,
+      "BetRivers": -108.0,
+      "bet365": -111.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_GB_NO",
+   "game": "GB at NO",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": 7.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "NO +7",
+     "fair": 0.5108,
+     "books": {
+      "FanDuel": -115.0
+     }
+    },
+    {
+     "lab": "GB -7",
+     "fair": 0.4892,
+     "books": {
+      "FanDuel": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_GB_NO",
+   "game": "GB at NO",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": 8.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "NO +8.5",
+     "fair": 0.5483,
+     "books": {
+      "BetRivers": -137.0
+     }
+    },
+    {
+     "lab": "GB -8.5",
+     "fair": 0.4517,
+     "books": {
+      "BetRivers": 110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_GB_NO",
+   "game": "GB at NO",
+   "start": "2026-12-06T18:00Z",
+   "mk": "spread",
+   "line": 7.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "NO +7.5",
+     "fair": 0.5263,
+     "books": {
+      "BetRivers": -125.0
+     }
+    },
+    {
+     "lab": "GB -7.5",
+     "fair": 0.4737,
+     "books": {
+      "BetRivers": -100.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_MIA_DEN",
+   "game": "MIA at DEN",
+   "start": "2026-12-06T21:05Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "DEN ML",
+     "fair": 0.9129,
+     "books": {
+      "DraftKings": -1660.0,
+      "FanDuel": -2200.0,
+      "BetMGM": -1600.0,
+      "Caesars": -1450.0,
+      "BetRivers": -1667.0,
+      "bet365": -2000.0,
+      "Fanatics": -1500.0
+     }
+    },
+    {
+     "lab": "MIA ML",
+     "fair": 0.0871,
+     "books": {
+      "DraftKings": 1040.0,
+      "FanDuel": 1100.0,
+      "BetMGM": 1050.0,
+      "Caesars": 850.0,
+      "BetRivers": 850.0,
+      "bet365": 1000.0,
+      "Fanatics": 900.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_MIA_DEN",
+   "game": "MIA at DEN",
+   "start": "2026-12-06T21:05Z",
+   "mk": "spread",
+   "line": -16.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "DEN -16.5",
+     "fair": 0.4913,
+     "books": {
+      "DraftKings": -105.0,
+      "FanDuel": -105.0,
+      "BetMGM": -108.0,
+      "Caesars": -105.0,
+      "bet365": -107.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "MIA +16.5",
+     "fair": 0.5087,
+     "books": {
+      "DraftKings": -115.0,
+      "FanDuel": -115.0,
+      "BetMGM": -110.0,
+      "Caesars": -115.0,
+      "bet365": -113.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_MIA_DEN",
+   "game": "MIA at DEN",
+   "start": "2026-12-06T21:05Z",
+   "mk": "total",
+   "line": 36.5,
+   "n_books": 5,
+   "sides": [
+    {
+     "lab": "Over 36.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -102.0,
+      "FanDuel": -105.0,
+      "Caesars": -103.0,
+      "BetRivers": -108.0,
+      "bet365": -105.0
+     }
+    },
+    {
+     "lab": "Under 36.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -118.0,
+      "FanDuel": -115.0,
+      "Caesars": -118.0,
+      "BetRivers": -113.0,
+      "bet365": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_MIA_DEN",
+   "game": "MIA at DEN",
+   "start": "2026-12-06T21:05Z",
+   "mk": "total",
+   "line": 36.0,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 36",
+     "fair": 0.4989,
+     "books": {
+      "BetMGM": -108.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 36",
+     "fair": 0.5011,
+     "books": {
+      "BetMGM": -110.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_MIA_DEN",
+   "game": "MIA at DEN",
+   "start": "2026-12-06T21:05Z",
+   "mk": "spread",
+   "line": -15.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "DEN -15.5",
+     "fair": 0.4957,
+     "books": {
+      "BetRivers": -108.0
+     }
+    },
+    {
+     "lab": "MIA +15.5",
+     "fair": 0.5043,
+     "books": {
+      "BetRivers": -112.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_MIA_DEN",
+   "game": "MIA at DEN",
+   "start": "2026-12-06T21:05Z",
+   "mk": "total",
+   "line": 35.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 35.5",
+     "fair": 0.5087,
+     "books": {
+      "BetRivers": -114.0
+     }
+    },
+    {
+     "lab": "Under 35.5",
+     "fair": 0.4913,
+     "books": {
+      "BetRivers": -106.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_PHI_ARI",
+   "game": "PHI at ARI",
+   "start": "2026-12-06T21:05Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "ARI ML",
+     "fair": 0.3419,
+     "books": {
+      "DraftKings": 176.0,
+      "FanDuel": 180.0,
+      "BetMGM": 180.0,
+      "Caesars": 185.0,
+      "BetRivers": 165.0,
+      "bet365": 185.0,
+      "Fanatics": 185.0
+     }
+    },
+    {
+     "lab": "PHI ML",
+     "fair": 0.6581,
+     "books": {
+      "DraftKings": -211.0,
+      "FanDuel": -215.0,
+      "BetMGM": -220.0,
+      "Caesars": -225.0,
+      "BetRivers": -210.0,
+      "bet365": -230.0,
+      "Fanatics": -225.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_PHI_ARI",
+   "game": "PHI at ARI",
+   "start": "2026-12-06T21:05Z",
+   "mk": "spread",
+   "line": 4.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "ARI +4.5",
+     "fair": 0.4978,
+     "books": {
+      "DraftKings": -106.0,
+      "FanDuel": -110.0,
+      "BetMGM": -108.0,
+      "Caesars": -108.0,
+      "BetRivers": -117.0,
+      "bet365": -109.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "PHI -4.5",
+     "fair": 0.5022,
+     "books": {
+      "DraftKings": -114.0,
+      "FanDuel": -110.0,
+      "BetMGM": -110.0,
+      "Caesars": -112.0,
+      "BetRivers": -106.0,
+      "bet365": -111.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_PHI_ARI",
+   "game": "PHI at ARI",
+   "start": "2026-12-06T21:05Z",
+   "mk": "total",
+   "line": 38.5,
+   "n_books": 4,
+   "sides": [
+    {
+     "lab": "Over 38.5",
+     "fair": 0.4924,
+     "books": {
+      "DraftKings": -104.0,
+      "FanDuel": -110.0,
+      "bet365": -107.0,
+      "BetRivers": -106.0
+     }
+    },
+    {
+     "lab": "Under 38.5",
+     "fair": 0.5076,
+     "books": {
+      "DraftKings": -115.0,
+      "FanDuel": -110.0,
+      "bet365": -113.0,
+      "BetRivers": -114.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_PHI_ARI",
+   "game": "PHI at ARI",
+   "start": "2026-12-06T21:05Z",
+   "mk": "total",
+   "line": 38.0,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 38",
+     "fair": 0.5,
+     "books": {
+      "BetMGM": -110.0,
+      "Caesars": -107.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 38",
+     "fair": 0.5,
+     "books": {
+      "BetMGM": -110.0,
+      "Caesars": -113.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_PHI_ARI",
+   "game": "PHI at ARI",
+   "start": "2026-12-06T21:05Z",
+   "mk": "total",
+   "line": 37.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 37.5",
+     "fair": 0.5,
+     "books": {
+      "BetRivers": -112.0
+     }
+    },
+    {
+     "lab": "Under 37.5",
+     "fair": 0.5,
+     "books": {
+      "BetRivers": -112.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_BUF_NE",
+   "game": "BUF at NE",
+   "start": "2026-12-06T21:25Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "NE ML",
+     "fair": 0.1923,
+     "books": {
+      "DraftKings": 388.0,
+      "FanDuel": 430.0,
+      "BetMGM": 400.0,
+      "Caesars": 390.0,
+      "BetRivers": 430.0,
+      "bet365": 400.0,
+      "Fanatics": 370.0
+     }
+    },
+    {
+     "lab": "BUF ML",
+     "fair": 0.8077,
+     "books": {
+      "DraftKings": -507.0,
+      "FanDuel": -590.0,
+      "BetMGM": -525.0,
+      "Caesars": -530.0,
+      "BetRivers": -590.0,
+      "bet365": -550.0,
+      "Fanatics": -500.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_BUF_NE",
+   "game": "BUF at NE",
+   "start": "2026-12-06T21:25Z",
+   "mk": "spread",
+   "line": 9.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "NE +9.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -106.0,
+      "FanDuel": -100.0,
+      "Caesars": -105.0,
+      "bet365": -105.0,
+      "Fanatics": -105.0,
+      "BetRivers": -105.0
+     }
+    },
+    {
+     "lab": "BUF -9.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -113.0,
+      "FanDuel": -120.0,
+      "Caesars": -115.0,
+      "bet365": -115.0,
+      "Fanatics": -115.0,
+      "BetRivers": -118.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_BUF_NE",
+   "game": "BUF at NE",
+   "start": "2026-12-06T21:25Z",
+   "mk": "total",
+   "line": 42.5,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 42.5",
+     "fair": 0.5174,
+     "books": {
+      "DraftKings": -118.0,
+      "bet365": -119.0,
+      "BetRivers": -118.0
+     }
+    },
+    {
+     "lab": "Under 42.5",
+     "fair": 0.4826,
+     "books": {
+      "DraftKings": -102.0,
+      "bet365": -101.0,
+      "BetRivers": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_BUF_NE",
+   "game": "BUF at NE",
+   "start": "2026-12-06T21:25Z",
+   "mk": "total",
+   "line": 43.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 43.5",
+     "fair": 0.4783,
+     "books": {
+      "FanDuel": -100.0
+     }
+    },
+    {
+     "lab": "Under 43.5",
+     "fair": 0.5217,
+     "books": {
+      "FanDuel": -120.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_BUF_NE",
+   "game": "BUF at NE",
+   "start": "2026-12-06T21:25Z",
+   "mk": "spread",
+   "line": 10.0,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "NE +10",
+     "fair": 0.5055,
+     "books": {
+      "BetMGM": -112.0,
+      "BetRivers": -112.0
+     }
+    },
+    {
+     "lab": "BUF -10",
+     "fair": 0.4945,
+     "books": {
+      "BetMGM": -105.0,
+      "BetRivers": -109.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_BUF_NE",
+   "game": "BUF at NE",
+   "start": "2026-12-06T21:25Z",
+   "mk": "total",
+   "line": 43.0,
+   "n_books": 4,
+   "sides": [
+    {
+     "lab": "Over 43",
+     "fair": 0.4984,
+     "books": {
+      "BetMGM": -108.0,
+      "Caesars": -109.0,
+      "BetRivers": -108.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 43",
+     "fair": 0.5016,
+     "books": {
+      "BetMGM": -110.0,
+      "Caesars": -110.0,
+      "BetRivers": -113.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_CAR_MIN",
+   "game": "CAR at MIN",
+   "start": "2026-12-06T21:25Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "MIN ML",
+     "fair": 0.7136,
+     "books": {
+      "DraftKings": -280.0,
+      "FanDuel": -290.0,
+      "BetMGM": -285.0,
+      "Caesars": -295.0,
+      "BetRivers": -315.0,
+      "bet365": -290.0,
+      "Fanatics": -285.0
+     }
+    },
+    {
+     "lab": "CAR ML",
+     "fair": 0.2864,
+     "books": {
+      "DraftKings": 230.0,
+      "FanDuel": 235.0,
+      "BetMGM": 230.0,
+      "Caesars": 235.0,
+      "BetRivers": 240.0,
+      "bet365": 235.0,
+      "Fanatics": 230.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_CAR_MIN",
+   "game": "CAR at MIN",
+   "start": "2026-12-06T21:25Z",
+   "mk": "spread",
+   "line": -6.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "MIN -6.5",
+     "fair": 0.4945,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -106.0,
+      "BetMGM": -108.0,
+      "Caesars": -107.0,
+      "BetRivers": -115.0,
+      "bet365": -107.0,
+      "Fanatics": -105.0
+     }
+    },
+    {
+     "lab": "CAR +6.5",
+     "fair": 0.5055,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -114.0,
+      "BetMGM": -110.0,
+      "Caesars": -112.0,
+      "BetRivers": -107.0,
+      "bet365": -113.0,
+      "Fanatics": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_CAR_MIN",
+   "game": "CAR at MIN",
+   "start": "2026-12-06T21:25Z",
+   "mk": "total",
+   "line": 43.5,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 43.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -122.0,
+      "FanDuel": -115.0,
+      "BetRivers": -106.0
+     }
+    },
+    {
+     "lab": "Under 43.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": 102.0,
+      "FanDuel": -105.0,
+      "BetRivers": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_CAR_MIN",
+   "game": "CAR at MIN",
+   "start": "2026-12-06T21:25Z",
+   "mk": "total",
+   "line": 44.0,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "Over 44",
+     "fair": 0.5,
+     "books": {
+      "BetMGM": -108.0,
+      "Caesars": -110.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 44",
+     "fair": 0.5,
+     "books": {
+      "BetMGM": -110.0,
+      "Caesars": -110.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_CAR_MIN",
+   "game": "CAR at MIN",
+   "start": "2026-12-06T21:25Z",
+   "mk": "total",
+   "line": 44.5,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 44.5",
+     "fair": 0.4833,
+     "books": {
+      "bet365": -101.0,
+      "BetRivers": -105.0
+     }
+    },
+    {
+     "lab": "Under 44.5",
+     "fair": 0.5167,
+     "books": {
+      "bet365": -119.0,
+      "BetRivers": -118.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_HOU_PIT",
+   "game": "HOU at PIT",
+   "start": "2026-12-07T01:20Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "PIT ML",
+     "fair": 0.4417,
+     "books": {
+      "DraftKings": 115.0,
+      "FanDuel": 120.0,
+      "BetMGM": 115.0,
+      "Caesars": 119.0,
+      "BetRivers": 116.0,
+      "bet365": 118.0,
+      "Fanatics": 115.0
+     }
+    },
+    {
+     "lab": "HOU ML",
+     "fair": 0.5583,
+     "books": {
+      "DraftKings": -135.0,
+      "FanDuel": -142.0,
+      "BetMGM": -140.0,
+      "Caesars": -141.0,
+      "BetRivers": -141.0,
+      "bet365": -138.0,
+      "Fanatics": -140.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_HOU_PIT",
+   "game": "HOU at PIT",
+   "start": "2026-12-07T01:20Z",
+   "mk": "spread",
+   "line": 2.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "PIT +2.5",
+     "fair": 0.4902,
+     "books": {
+      "DraftKings": -105.0,
+      "FanDuel": -105.0,
+      "BetMGM": -108.0,
+      "Caesars": -105.0,
+      "BetRivers": -105.0,
+      "bet365": -109.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "HOU -2.5",
+     "fair": 0.5098,
+     "books": {
+      "DraftKings": -114.0,
+      "FanDuel": -115.0,
+      "BetMGM": -110.0,
+      "Caesars": -115.0,
+      "BetRivers": -117.0,
+      "bet365": -111.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_HOU_PIT",
+   "game": "HOU at PIT",
+   "start": "2026-12-07T01:20Z",
+   "mk": "total",
+   "line": 39.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "Over 39.5",
+     "fair": 0.5087,
+     "books": {
+      "DraftKings": -113.0,
+      "FanDuel": -115.0,
+      "Caesars": -114.0,
+      "bet365": -113.0,
+      "Fanatics": -115.0,
+      "BetRivers": -114.0
+     }
+    },
+    {
+     "lab": "Under 39.5",
+     "fair": 0.4913,
+     "books": {
+      "DraftKings": -106.0,
+      "FanDuel": -105.0,
+      "Caesars": -106.0,
+      "bet365": -107.0,
+      "Fanatics": -105.0,
+      "BetRivers": -106.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_HOU_PIT",
+   "game": "HOU at PIT",
+   "start": "2026-12-07T01:20Z",
+   "mk": "total",
+   "line": 40.0,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 40",
+     "fair": 0.4962,
+     "books": {
+      "BetMGM": -108.0,
+      "BetRivers": -108.0
+     }
+    },
+    {
+     "lab": "Under 40",
+     "fair": 0.5038,
+     "books": {
+      "BetMGM": -110.0,
+      "BetRivers": -113.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_DAL_SEA",
+   "game": "DAL at SEA",
+   "start": "2026-12-08T01:15Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "SEA ML",
+     "fair": 0.7241,
+     "books": {
+      "DraftKings": -299.0,
+      "FanDuel": -330.0,
+      "BetMGM": -300.0,
+      "Caesars": -310.0,
+      "BetRivers": -345.0,
+      "bet365": -320.0,
+      "Fanatics": -300.0
+     }
+    },
+    {
+     "lab": "DAL ML",
+     "fair": 0.2759,
+     "books": {
+      "DraftKings": 243.0,
+      "FanDuel": 265.0,
+      "BetMGM": 250.0,
+      "Caesars": 245.0,
+      "BetRivers": 265.0,
+      "bet365": 260.0,
+      "Fanatics": 240.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_DAL_SEA",
+   "game": "DAL at SEA",
+   "start": "2026-12-08T01:15Z",
+   "mk": "spread",
+   "line": -6.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "SEA -6.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -115.0,
+      "FanDuel": -115.0,
+      "BetMGM": -115.0,
+      "Caesars": -110.0,
+      "BetRivers": -109.0,
+      "bet365": -115.0,
+      "Fanatics": -115.0
+     }
+    },
+    {
+     "lab": "DAL +6.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -105.0,
+      "FanDuel": -105.0,
+      "BetMGM": -105.0,
+      "Caesars": -109.0,
+      "BetRivers": -112.0,
+      "bet365": -105.0,
+      "Fanatics": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_DAL_SEA",
+   "game": "DAL at SEA",
+   "start": "2026-12-08T01:15Z",
+   "mk": "total",
+   "line": 51.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "Over 51.5",
+     "fair": 0.5022,
+     "books": {
+      "DraftKings": -114.0,
+      "FanDuel": -115.0,
+      "Caesars": -110.0,
+      "BetRivers": -108.0,
+      "bet365": -112.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 51.5",
+     "fair": 0.4978,
+     "books": {
+      "DraftKings": -105.0,
+      "FanDuel": -105.0,
+      "Caesars": -110.0,
+      "BetRivers": -113.0,
+      "bet365": -108.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_13_DAL_SEA",
+   "game": "DAL at SEA",
+   "start": "2026-12-08T01:15Z",
+   "mk": "total",
+   "line": 52.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 52",
+     "fair": 0.4978,
+     "books": {
+      "BetMGM": -108.0
+     }
+    },
+    {
+     "lab": "Under 52",
+     "fair": 0.5022,
+     "books": {
+      "BetMGM": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869535",
+   "game": "JXST at LIB",
+   "start": "2026-12-04T23:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "LIB ML",
+     "fair": 0.8088,
+     "books": {
+      "DraftKings": -550.0,
+      "FanDuel": -520.0,
+      "BetMGM": -525.0,
+      "Caesars": -530.0,
+      "BetRivers": -590.0,
+      "bet365": -550.0,
+      "Fanatics": -550.0
+     }
+    },
+    {
+     "lab": "JXST ML",
+     "fair": 0.1912,
+     "books": {
+      "DraftKings": 410.0,
+      "FanDuel": 390.0,
+      "BetMGM": 400.0,
+      "Caesars": 400.0,
+      "BetRivers": 400.0,
+      "bet365": 400.0,
+      "Fanatics": 410.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869535",
+   "game": "JXST at LIB",
+   "start": "2026-12-04T23:00Z",
+   "mk": "spread",
+   "line": -13.5,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "LIB -13.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -105.0,
+      "FanDuel": -105.0,
+      "bet365": -107.0
+     }
+    },
+    {
+     "lab": "JXST +13.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -115.0,
+      "FanDuel": -115.0,
+      "bet365": -113.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869535",
+   "game": "JXST at LIB",
+   "start": "2026-12-04T23:00Z",
+   "mk": "total",
+   "line": 51.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "Over 51.5",
+     "fair": 0.4935,
+     "books": {
+      "DraftKings": -102.0,
+      "FanDuel": -112.0,
+      "BetMGM": -105.0,
+      "BetRivers": -108.0,
+      "bet365": -107.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 51.5",
+     "fair": 0.5065,
+     "books": {
+      "DraftKings": -118.0,
+      "FanDuel": -108.0,
+      "BetMGM": -115.0,
+      "BetRivers": -114.0,
+      "bet365": -113.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869535",
+   "game": "JXST at LIB",
+   "start": "2026-12-04T23:00Z",
+   "mk": "spread",
+   "line": -13.0,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "LIB -13",
+     "fair": 0.5,
+     "books": {
+      "BetMGM": -110.0,
+      "Caesars": -108.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "JXST +13",
+     "fair": 0.5,
+     "books": {
+      "BetMGM": -108.0,
+      "Caesars": -113.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869535",
+   "game": "JXST at LIB",
+   "start": "2026-12-04T23:00Z",
+   "mk": "total",
+   "line": 51.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 51",
+     "fair": 0.5043,
+     "books": {
+      "Caesars": -112.0
+     }
+    },
+    {
+     "lab": "Under 51",
+     "fair": 0.4957,
+     "books": {
+      "Caesars": -108.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869535",
+   "game": "JXST at LIB",
+   "start": "2026-12-04T23:00Z",
+   "mk": "spread",
+   "line": -11.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "LIB -11",
+     "fair": 0.5408,
+     "books": {
+      "BetRivers": -132.0
+     }
+    },
+    {
+     "lab": "JXST +11",
+     "fair": 0.4592,
+     "books": {
+      "BetRivers": 107.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869546",
+   "game": "LT at GASO",
+   "start": "2026-12-05T00:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "GASO ML",
+     "fair": 0.5653,
+     "books": {
+      "DraftKings": -142.0,
+      "FanDuel": -142.0,
+      "BetMGM": -145.0,
+      "Caesars": -143.0,
+      "BetRivers": -139.0,
+      "bet365": -146.0,
+      "Fanatics": -145.0
+     }
+    },
+    {
+     "lab": "LT ML",
+     "fair": 0.4347,
+     "books": {
+      "DraftKings": 120.0,
+      "FanDuel": 120.0,
+      "BetMGM": 120.0,
+      "Caesars": 121.0,
+      "BetRivers": 115.0,
+      "bet365": 123.0,
+      "Fanatics": 120.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869546",
+   "game": "LT at GASO",
+   "start": "2026-12-05T00:00Z",
+   "mk": "spread",
+   "line": -2.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "GASO -2.5",
+     "fair": 0.5152,
+     "books": {
+      "DraftKings": -115.0,
+      "FanDuel": -116.0,
+      "BetMGM": -118.0,
+      "Caesars": -120.0,
+      "bet365": -115.0,
+      "Fanatics": -120.0
+     }
+    },
+    {
+     "lab": "LT +2.5",
+     "fair": 0.4848,
+     "books": {
+      "DraftKings": -105.0,
+      "FanDuel": -104.0,
+      "BetMGM": -102.0,
+      "Caesars": 100.0,
+      "bet365": -105.0,
+      "Fanatics": 100.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869546",
+   "game": "LT at GASO",
+   "start": "2026-12-05T00:00Z",
+   "mk": "total",
+   "line": 52.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "Over 52.5",
+     "fair": 0.5011,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -115.0,
+      "BetMGM": -110.0,
+      "Caesars": -113.0,
+      "BetRivers": -107.0,
+      "bet365": -110.0
+     }
+    },
+    {
+     "lab": "Under 52.5",
+     "fair": 0.4989,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -105.0,
+      "BetMGM": -108.0,
+      "Caesars": -107.0,
+      "BetRivers": -117.0,
+      "bet365": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869546",
+   "game": "LT at GASO",
+   "start": "2026-12-05T00:00Z",
+   "mk": "spread",
+   "line": -2.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "GASO -2",
+     "fair": 0.5227,
+     "books": {
+      "BetRivers": -121.0
+     }
+    },
+    {
+     "lab": "LT +2",
+     "fair": 0.4773,
+     "books": {
+      "BetRivers": 100.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869546",
+   "game": "LT at GASO",
+   "start": "2026-12-05T00:00Z",
+   "mk": "total",
+   "line": 52.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 52",
+     "fair": 0.5,
+     "books": {
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 52",
+     "fair": 0.5,
+     "books": {
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869542",
+   "game": "SDSU at BOIS",
+   "start": "2026-12-05T01:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "BOIS ML",
+     "fair": 0.8525,
+     "books": {
+      "DraftKings": -800.0,
+      "FanDuel": -800.0,
+      "BetMGM": -750.0,
+      "Caesars": -800.0,
+      "BetRivers": -770.0,
+      "bet365": -800.0,
+      "Fanatics": -750.0
+     }
+    },
+    {
+     "lab": "SDSU ML",
+     "fair": 0.1475,
+     "books": {
+      "DraftKings": 550.0,
+      "FanDuel": 570.0,
+      "BetMGM": 575.0,
+      "Caesars": 550.0,
+      "BetRivers": 510.0,
+      "bet365": 550.0,
+      "Fanatics": 525.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869542",
+   "game": "SDSU at BOIS",
+   "start": "2026-12-05T01:00Z",
+   "mk": "spread",
+   "line": -16.5,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "BOIS -16.5",
+     "fair": 0.5174,
+     "books": {
+      "DraftKings": -118.0,
+      "FanDuel": -120.0,
+      "Fanatics": -115.0
+     }
+    },
+    {
+     "lab": "SDSU +16.5",
+     "fair": 0.4826,
+     "books": {
+      "DraftKings": -102.0,
+      "FanDuel": -100.0,
+      "Fanatics": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869542",
+   "game": "SDSU at BOIS",
+   "start": "2026-12-05T01:00Z",
+   "mk": "total",
+   "line": 57.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "Over 57.5",
+     "fair": 0.5043,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -115.0,
+      "BetMGM": -110.0,
+      "Caesars": -113.0,
+      "BetRivers": -114.0,
+      "bet365": -112.0,
+      "Fanatics": -105.0
+     }
+    },
+    {
+     "lab": "Under 57.5",
+     "fair": 0.4957,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -105.0,
+      "BetMGM": -108.0,
+      "Caesars": -107.0,
+      "BetRivers": -109.0,
+      "bet365": -108.0,
+      "Fanatics": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869542",
+   "game": "SDSU at BOIS",
+   "start": "2026-12-05T01:00Z",
+   "mk": "spread",
+   "line": -17.0,
+   "n_books": 3,
+   "sides": [
+    {
+     "lab": "BOIS -17",
+     "fair": 0.5043,
+     "books": {
+      "BetMGM": -110.0,
+      "Caesars": -113.0,
+      "BetRivers": -113.0
+     }
+    },
+    {
+     "lab": "SDSU +17",
+     "fair": 0.4957,
+     "books": {
+      "BetMGM": -108.0,
+      "Caesars": -107.0,
+      "BetRivers": -109.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869542",
+   "game": "SDSU at BOIS",
+   "start": "2026-12-05T01:00Z",
+   "mk": "spread",
+   "line": -17.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "BOIS -17.5",
+     "fair": 0.4848,
+     "books": {
+      "bet365": -103.0
+     }
+    },
+    {
+     "lab": "SDSU +17.5",
+     "fair": 0.5152,
+     "books": {
+      "bet365": -117.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869533",
+   "game": "TTU at UTAH",
+   "start": "2026-12-05T01:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "UTAH ML",
+     "fair": 0.57,
+     "books": {
+      "DraftKings": -148.0,
+      "FanDuel": -146.0,
+      "BetMGM": -145.0,
+      "Caesars": -145.0,
+      "BetRivers": -157.0,
+      "bet365": -148.0,
+      "Fanatics": -145.0
+     }
+    },
+    {
+     "lab": "TTU ML",
+     "fair": 0.43,
+     "books": {
+      "DraftKings": 124.0,
+      "FanDuel": 122.0,
+      "BetMGM": 120.0,
+      "Caesars": 124.0,
+      "BetRivers": 125.0,
+      "bet365": 124.0,
+      "Fanatics": 120.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869533",
+   "game": "TTU at UTAH",
+   "start": "2026-12-05T01:00Z",
+   "mk": "spread",
+   "line": -2.5,
+   "n_books": 5,
+   "sides": [
+    {
+     "lab": "UTAH -2.5",
+     "fair": 0.514,
+     "books": {
+      "DraftKings": -118.0,
+      "FanDuel": -115.0,
+      "Caesars": -117.0,
+      "bet365": -119.0,
+      "Fanatics": -115.0
+     }
+    },
+    {
+     "lab": "TTU +2.5",
+     "fair": 0.486,
+     "books": {
+      "DraftKings": -102.0,
+      "FanDuel": -105.0,
+      "Caesars": -104.0,
+      "bet365": -101.0,
+      "Fanatics": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869533",
+   "game": "TTU at UTAH",
+   "start": "2026-12-05T01:00Z",
+   "mk": "total",
+   "line": 61.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "Over 61.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -112.0,
+      "FanDuel": -110.0,
+      "BetMGM": -108.0,
+      "Caesars": -109.0,
+      "BetRivers": -113.0,
+      "bet365": -111.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 61.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -108.0,
+      "FanDuel": -110.0,
+      "BetMGM": -110.0,
+      "Caesars": -110.0,
+      "BetRivers": -108.0,
+      "bet365": -109.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869533",
+   "game": "TTU at UTAH",
+   "start": "2026-12-05T01:00Z",
+   "mk": "spread",
+   "line": -3.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "UTAH -3",
+     "fair": 0.4826,
+     "books": {
+      "BetMGM": -102.0
+     }
+    },
+    {
+     "lab": "TTU +3",
+     "fair": 0.5174,
+     "books": {
+      "BetMGM": -118.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869533",
+   "game": "TTU at UTAH",
+   "start": "2026-12-05T01:00Z",
+   "mk": "spread",
+   "line": -2.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "UTAH -2",
+     "fair": 0.5507,
+     "books": {
+      "BetRivers": -137.0
+     }
+    },
+    {
+     "lab": "TTU +2",
+     "fair": 0.4493,
+     "books": {
+      "BetRivers": 112.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401874049",
+   "game": "NDSU at UNM",
+   "start": "2026-12-05T02:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "UNM ML",
+     "fair": 0.7095,
+     "books": {
+      "DraftKings": -285.0,
+      "FanDuel": -275.0,
+      "BetMGM": -285.0,
+      "Caesars": -280.0,
+      "BetRivers": -295.0,
+      "bet365": -290.0,
+      "Fanatics": -300.0
+     }
+    },
+    {
+     "lab": "NDSU ML",
+     "fair": 0.2905,
+     "books": {
+      "DraftKings": 230.0,
+      "FanDuel": 225.0,
+      "BetMGM": 230.0,
+      "Caesars": 225.0,
+      "BetRivers": 225.0,
+      "bet365": 235.0,
+      "Fanatics": 240.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401874049",
+   "game": "NDSU at UNM",
+   "start": "2026-12-05T02:00Z",
+   "mk": "spread",
+   "line": -7.0,
+   "n_books": 4,
+   "sides": [
+    {
+     "lab": "UNM -7",
+     "fair": 0.506,
+     "books": {
+      "DraftKings": -112.0,
+      "BetMGM": -112.0,
+      "Caesars": -109.0,
+      "Fanatics": -115.0
+     }
+    },
+    {
+     "lab": "NDSU +7",
+     "fair": 0.494,
+     "books": {
+      "DraftKings": -108.0,
+      "BetMGM": -105.0,
+      "Caesars": -110.0,
+      "Fanatics": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401874049",
+   "game": "NDSU at UNM",
+   "start": "2026-12-05T02:00Z",
+   "mk": "total",
+   "line": 39.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "Over 39.5",
+     "fair": 0.5077,
+     "books": {
+      "DraftKings": -115.0,
+      "FanDuel": -114.0,
+      "BetMGM": -112.0,
+      "Caesars": -112.0,
+      "BetRivers": -113.0,
+      "bet365": -114.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 39.5",
+     "fair": 0.4923,
+     "books": {
+      "DraftKings": -105.0,
+      "FanDuel": -106.0,
+      "BetMGM": -105.0,
+      "Caesars": -109.0,
+      "BetRivers": -110.0,
+      "bet365": -106.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401874049",
+   "game": "NDSU at UNM",
+   "start": "2026-12-05T02:00Z",
+   "mk": "spread",
+   "line": -6.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "UNM -6.5",
+     "fair": 0.5304,
+     "books": {
+      "FanDuel": -124.0
+     }
+    },
+    {
+     "lab": "NDSU +6.5",
+     "fair": 0.4696,
+     "books": {
+      "FanDuel": 104.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401874049",
+   "game": "NDSU at UNM",
+   "start": "2026-12-05T02:00Z",
+   "mk": "spread",
+   "line": -6.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "UNM -6",
+     "fair": 0.5305,
+     "books": {
+      "BetRivers": -127.0
+     }
+    },
+    {
+     "lab": "NDSU +6",
+     "fair": 0.4695,
+     "books": {
+      "BetRivers": 102.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401874049",
+   "game": "NDSU at UNM",
+   "start": "2026-12-05T02:00Z",
+   "mk": "spread",
+   "line": -7.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "UNM -7.5",
+     "fair": 0.4718,
+     "books": {
+      "bet365": 103.0
+     }
+    },
+    {
+     "lab": "NDSU +7.5",
+     "fair": 0.5282,
+     "books": {
+      "bet365": -123.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401858318",
+   "game": "WAKE at MIA",
+   "start": "2026-12-05T17:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "MIA ML",
+     "fair": 0.5991,
+     "books": {
+      "DraftKings": -166.0,
+      "FanDuel": -160.0,
+      "BetMGM": -160.0,
+      "Caesars": -162.0,
+      "BetRivers": -177.0,
+      "bet365": -165.0,
+      "Fanatics": -170.0
+     }
+    },
+    {
+     "lab": "WAKE ML",
+     "fair": 0.4009,
+     "books": {
+      "DraftKings": 140.0,
+      "FanDuel": 134.0,
+      "BetMGM": 135.0,
+      "Caesars": 137.0,
+      "BetRivers": 140.0,
+      "bet365": 140.0,
+      "Fanatics": 140.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401858318",
+   "game": "WAKE at MIA",
+   "start": "2026-12-05T17:00Z",
+   "mk": "spread",
+   "line": -3.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "MIA -3.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -105.0,
+      "FanDuel": -105.0,
+      "BetMGM": -105.0,
+      "Caesars": -102.0,
+      "bet365": -104.0,
+      "Fanatics": -105.0
+     }
+    },
+    {
+     "lab": "WAKE +3.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -115.0,
+      "FanDuel": -115.0,
+      "BetMGM": -112.0,
+      "Caesars": -120.0,
+      "bet365": -116.0,
+      "Fanatics": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401858318",
+   "game": "WAKE at MIA",
+   "start": "2026-12-05T17:00Z",
+   "mk": "total",
+   "line": 57.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 57.5",
+     "fair": 0.5174,
+     "books": {
+      "DraftKings": -118.0
+     }
+    },
+    {
+     "lab": "Under 57.5",
+     "fair": 0.4826,
+     "books": {
+      "DraftKings": -102.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401858318",
+   "game": "WAKE at MIA",
+   "start": "2026-12-05T17:00Z",
+   "mk": "total",
+   "line": 58.5,
+   "n_books": 4,
+   "sides": [
+    {
+     "lab": "Over 58.5",
+     "fair": 0.4918,
+     "books": {
+      "FanDuel": -105.0,
+      "BetMGM": -105.0,
+      "BetRivers": -108.0,
+      "bet365": -106.0
+     }
+    },
+    {
+     "lab": "Under 58.5",
+     "fair": 0.5082,
+     "books": {
+      "FanDuel": -115.0,
+      "BetMGM": -112.0,
+      "BetRivers": -115.0,
+      "bet365": -114.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401858318",
+   "game": "WAKE at MIA",
+   "start": "2026-12-05T17:00Z",
+   "mk": "total",
+   "line": 58.0,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 58",
+     "fair": 0.4978,
+     "books": {
+      "Caesars": -108.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 58",
+     "fair": 0.5022,
+     "books": {
+      "Caesars": -112.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401858318",
+   "game": "WAKE at MIA",
+   "start": "2026-12-05T17:00Z",
+   "mk": "spread",
+   "line": -3.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "MIA -3",
+     "fair": 0.5263,
+     "books": {
+      "BetRivers": -125.0
+     }
+    },
+    {
+     "lab": "WAKE +3",
+     "fair": 0.4737,
+     "books": {
+      "BetRivers": 100.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869536",
+   "game": "TOL at BUFF",
+   "start": "2026-12-05T17:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "BUFF ML",
+     "fair": 0.2864,
+     "books": {
+      "DraftKings": 235.0,
+      "FanDuel": 230.0,
+      "BetMGM": 230.0,
+      "Caesars": 235.0,
+      "BetRivers": 235.0,
+      "bet365": 235.0,
+      "Fanatics": 230.0
+     }
+    },
+    {
+     "lab": "TOL ML",
+     "fair": 0.7136,
+     "books": {
+      "DraftKings": -290.0,
+      "FanDuel": -285.0,
+      "BetMGM": -285.0,
+      "Caesars": -295.0,
+      "BetRivers": -305.0,
+      "bet365": -290.0,
+      "Fanatics": -285.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869536",
+   "game": "TOL at BUFF",
+   "start": "2026-12-05T17:00Z",
+   "mk": "spread",
+   "line": 7.5,
+   "n_books": 4,
+   "sides": [
+    {
+     "lab": "BUFF +7.5",
+     "fair": 0.5163,
+     "books": {
+      "DraftKings": -118.0,
+      "FanDuel": -120.0,
+      "Caesars": -114.0,
+      "bet365": -117.0
+     }
+    },
+    {
+     "lab": "TOL -7.5",
+     "fair": 0.4837,
+     "books": {
+      "DraftKings": -102.0,
+      "FanDuel": -100.0,
+      "Caesars": -106.0,
+      "bet365": -103.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869536",
+   "game": "TOL at BUFF",
+   "start": "2026-12-05T17:00Z",
+   "mk": "total",
+   "line": 48.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 48.5",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -115.0
+     }
+    },
+    {
+     "lab": "Under 48.5",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869536",
+   "game": "TOL at BUFF",
+   "start": "2026-12-05T17:00Z",
+   "mk": "total",
+   "line": 49.5,
+   "n_books": 4,
+   "sides": [
+    {
+     "lab": "Over 49.5",
+     "fair": 0.5,
+     "books": {
+      "FanDuel": -110.0,
+      "BetMGM": -105.0,
+      "BetRivers": -112.0,
+      "bet365": -110.0
+     }
+    },
+    {
+     "lab": "Under 49.5",
+     "fair": 0.5,
+     "books": {
+      "FanDuel": -110.0,
+      "BetMGM": -112.0,
+      "BetRivers": -112.0,
+      "bet365": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869536",
+   "game": "TOL at BUFF",
+   "start": "2026-12-05T17:00Z",
+   "mk": "spread",
+   "line": 7.0,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "BUFF +7",
+     "fair": 0.4907,
+     "books": {
+      "BetMGM": -105.0,
+      "Fanatics": -105.0
+     }
+    },
+    {
+     "lab": "TOL -7",
+     "fair": 0.5093,
+     "books": {
+      "BetMGM": -112.0,
+      "Fanatics": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869536",
+   "game": "TOL at BUFF",
+   "start": "2026-12-05T17:00Z",
+   "mk": "total",
+   "line": 49.0,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "Over 49",
+     "fair": 0.5,
+     "books": {
+      "Caesars": -112.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 49",
+     "fair": 0.5,
+     "books": {
+      "Caesars": -112.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869536",
+   "game": "TOL at BUFF",
+   "start": "2026-12-05T17:00Z",
+   "mk": "spread",
+   "line": 8.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "BUFF +8",
+     "fair": 0.5254,
+     "books": {
+      "BetRivers": -124.0
+     }
+    },
+    {
+     "lab": "TOL -8",
+     "fair": 0.4746,
+     "books": {
+      "BetRivers": 100.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869545",
+   "game": "TEX at UGA",
+   "start": "2026-12-05T21:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "UGA ML",
+     "fair": 0.7559,
+     "books": {
+      "DraftKings": -375.0,
+      "FanDuel": -375.0,
+      "BetMGM": -375.0,
+      "Caesars": -380.0,
+      "BetRivers": -385.0,
+      "bet365": -380.0,
+      "Fanatics": -375.0
+     }
+    },
+    {
+     "lab": "TEX ML",
+     "fair": 0.2441,
+     "books": {
+      "DraftKings": 295.0,
+      "FanDuel": 290.0,
+      "BetMGM": 300.0,
+      "Caesars": 290.0,
+      "BetRivers": 290.0,
+      "bet365": 300.0,
+      "Fanatics": 290.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869545",
+   "game": "TEX at UGA",
+   "start": "2026-12-05T21:00Z",
+   "mk": "spread",
+   "line": -9.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "UGA -9.5",
+     "fair": 0.5097,
+     "books": {
+      "DraftKings": -115.0,
+      "FanDuel": -114.0,
+      "BetMGM": -112.0,
+      "Caesars": -115.0,
+      "bet365": -113.0,
+      "Fanatics": -115.0
+     }
+    },
+    {
+     "lab": "TEX +9.5",
+     "fair": 0.4903,
+     "books": {
+      "DraftKings": -105.0,
+      "FanDuel": -106.0,
+      "BetMGM": -105.0,
+      "Caesars": -105.0,
+      "bet365": -107.0,
+      "Fanatics": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869545",
+   "game": "TEX at UGA",
+   "start": "2026-12-05T21:00Z",
+   "mk": "total",
+   "line": 44.5,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "Over 44.5",
+     "fair": 0.4978,
+     "books": {
+      "DraftKings": -108.0,
+      "FanDuel": -110.0,
+      "BetMGM": -108.0,
+      "Caesars": -110.0,
+      "BetRivers": -109.0,
+      "bet365": -107.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 44.5",
+     "fair": 0.5022,
+     "books": {
+      "DraftKings": -112.0,
+      "FanDuel": -110.0,
+      "BetMGM": -110.0,
+      "Caesars": -109.0,
+      "BetRivers": -113.0,
+      "bet365": -113.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869545",
+   "game": "TEX at UGA",
+   "start": "2026-12-05T21:00Z",
+   "mk": "spread",
+   "line": -9.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "UGA -9",
+     "fair": 0.5032,
+     "books": {
+      "BetRivers": -113.0
+     }
+    },
+    {
+     "lab": "TEX +9",
+     "fair": 0.4968,
+     "books": {
+      "BetRivers": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869532",
+   "game": "UNT at UTSA",
+   "start": "2026-12-06T01:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "UTSA ML",
+     "fair": 0.705,
+     "books": {
+      "DraftKings": -278.0,
+      "FanDuel": -265.0,
+      "BetMGM": -275.0,
+      "Caesars": -290.0,
+      "BetRivers": -305.0,
+      "bet365": -275.0,
+      "Fanatics": -285.0
+     }
+    },
+    {
+     "lab": "UNT ML",
+     "fair": 0.295,
+     "books": {
+      "DraftKings": 225.0,
+      "FanDuel": 215.0,
+      "BetMGM": 225.0,
+      "Caesars": 230.0,
+      "BetRivers": 230.0,
+      "bet365": 225.0,
+      "Fanatics": 230.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869532",
+   "game": "UNT at UTSA",
+   "start": "2026-12-06T01:00Z",
+   "mk": "spread",
+   "line": -7.0,
+   "n_books": 5,
+   "sides": [
+    {
+     "lab": "UTSA -7",
+     "fair": 0.5108,
+     "books": {
+      "DraftKings": -110.0,
+      "BetMGM": -110.0,
+      "Caesars": -118.0,
+      "BetRivers": -120.0,
+      "Fanatics": -115.0
+     }
+    },
+    {
+     "lab": "UNT +7",
+     "fair": 0.4892,
+     "books": {
+      "DraftKings": -110.0,
+      "BetMGM": -108.0,
+      "Caesars": -103.0,
+      "BetRivers": -104.0,
+      "Fanatics": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869532",
+   "game": "UNT at UTSA",
+   "start": "2026-12-06T01:00Z",
+   "mk": "total",
+   "line": 54.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "Over 54.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -108.0,
+      "BetMGM": -110.0,
+      "Caesars": -110.0,
+      "bet365": -109.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "Under 54.5",
+     "fair": 0.5,
+     "books": {
+      "DraftKings": -110.0,
+      "FanDuel": -112.0,
+      "BetMGM": -108.0,
+      "Caesars": -109.0,
+      "bet365": -111.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869532",
+   "game": "UNT at UTSA",
+   "start": "2026-12-06T01:00Z",
+   "mk": "spread",
+   "line": -6.5,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "UTSA -6.5",
+     "fair": 0.5217,
+     "books": {
+      "FanDuel": -120.0,
+      "bet365": -120.0
+     }
+    },
+    {
+     "lab": "UNT +6.5",
+     "fair": 0.4783,
+     "books": {
+      "FanDuel": -100.0,
+      "bet365": 100.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "401869532",
+   "game": "UNT at UTSA",
+   "start": "2026-12-06T01:00Z",
+   "mk": "total",
+   "line": 53.5,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 53.5",
+     "fair": 0.5097,
+     "books": {
+      "BetRivers": -115.0
+     }
+    },
+    {
+     "lab": "Under 53.5",
+     "fair": 0.4903,
+     "books": {
+      "BetRivers": -106.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "an:310055",
+   "game": "IU at UCLA",
+   "start": "2026-12-06T01:00Z",
+   "mk": "ml",
+   "line": 0.0,
+   "n_books": 7,
+   "sides": [
+    {
+     "lab": "UCLA ML",
+     "fair": 0.1684,
+     "books": {
+      "DraftKings": 455.0,
+      "FanDuel": 500.0,
+      "BetMGM": 500.0,
+      "Caesars": 450.0,
+      "BetRivers": 400.0,
+      "bet365": 475.0,
+      "Fanatics": 470.0
+     }
+    },
+    {
+     "lab": "IU ML",
+     "fair": 0.8316,
+     "books": {
+      "DraftKings": -625.0,
+      "FanDuel": -690.0,
+      "BetMGM": -650.0,
+      "Caesars": -675.0,
+      "BetRivers": -590.0,
+      "bet365": -650.0,
+      "Fanatics": -650.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "an:310055",
+   "game": "IU at UCLA",
+   "start": "2026-12-06T01:00Z",
+   "mk": "spread",
+   "line": 14.0,
+   "n_books": 4,
+   "sides": [
+    {
+     "lab": "UCLA +14",
+     "fair": 0.5022,
+     "books": {
+      "DraftKings": -112.0,
+      "BetMGM": -105.0,
+      "Caesars": -112.0,
+      "Fanatics": -110.0
+     }
+    },
+    {
+     "lab": "IU -14",
+     "fair": 0.4978,
+     "books": {
+      "DraftKings": -108.0,
+      "BetMGM": -112.0,
+      "Caesars": -108.0,
+      "Fanatics": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "an:310055",
+   "game": "IU at UCLA",
+   "start": "2026-12-06T01:00Z",
+   "mk": "total",
+   "line": 38.5,
+   "n_books": 6,
+   "sides": [
+    {
+     "lab": "Over 38.5",
+     "fair": 0.4946,
+     "books": {
+      "DraftKings": -108.0,
+      "FanDuel": -106.0,
+      "BetMGM": -105.0,
+      "Caesars": -112.0,
+      "BetRivers": -114.0,
+      "bet365": -107.0
+     }
+    },
+    {
+     "lab": "Under 38.5",
+     "fair": 0.5054,
+     "books": {
+      "DraftKings": -112.0,
+      "FanDuel": -114.0,
+      "BetMGM": -112.0,
+      "Caesars": -112.0,
+      "BetRivers": -109.0,
+      "bet365": -113.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "an:310055",
+   "game": "IU at UCLA",
+   "start": "2026-12-06T01:00Z",
+   "mk": "spread",
+   "line": 14.5,
+   "n_books": 2,
+   "sides": [
+    {
+     "lab": "UCLA +14.5",
+     "fair": 0.5185,
+     "books": {
+      "FanDuel": -116.0,
+      "bet365": -121.0
+     }
+    },
+    {
+     "lab": "IU -14.5",
+     "fair": 0.4815,
+     "books": {
+      "FanDuel": -104.0,
+      "bet365": 101.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "an:310055",
+   "game": "IU at UCLA",
+   "start": "2026-12-06T01:00Z",
+   "mk": "spread",
+   "line": 13.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "UCLA +13",
+     "fair": 0.4764,
+     "books": {
+      "BetRivers": 100.0
+     }
+    },
+    {
+     "lab": "IU -13",
+     "fair": 0.5236,
+     "books": {
+      "BetRivers": -122.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "cfb",
+   "game_id": "an:310055",
+   "game": "IU at UCLA",
+   "start": "2026-12-06T01:00Z",
+   "mk": "total",
+   "line": 39.0,
+   "n_books": 1,
+   "sides": [
+    {
+     "lab": "Over 39",
+     "fair": 0.4892,
+     "books": {
+      "Fanatics": -105.0
+     }
+    },
+    {
+     "lab": "Under 39",
+     "fair": 0.5108,
+     "books": {
+      "Fanatics": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401909450",
+   "game": "PHI at ATL",
+   "start": "2026-12-05T00:00Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "PHI -1.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -104.0
+     }
+    },
+    {
+     "lab": "ATL +1.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -106.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401909450",
+   "game": "PHI at ATL",
+   "start": "2026-12-05T00:00Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Over 229.5",
+     "fair": 0.504,
+     "books": {
+      "Best price": -108.0
+     }
+    },
+    {
+     "lab": "Under 229.5",
+     "fair": 0.496,
+     "books": {
+      "Best price": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401909450",
+   "game": "PHI at ATL",
+   "start": "2026-12-05T00:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "ATL ML",
+     "fair": 0.4795,
+     "books": {
+      "Best price": -101.0
+     }
+    },
+    {
+     "lab": "PHI ML",
+     "fair": 0.5205,
+     "books": {
+      "Best price": -120.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401909451",
+   "game": "SA at DAL",
+   "start": "2026-12-05T02:30Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Under 222.5",
+     "fair": 0.499,
+     "books": {
+      "Best price": -105.0
+     }
+    },
+    {
+     "lab": "Over 222.5",
+     "fair": 0.501,
+     "books": {
+      "Best price": -108.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401909451",
+   "game": "SA at DAL",
+   "start": "2026-12-05T02:30Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "DAL +8.5",
+     "fair": 0.5098,
+     "books": {
+      "Best price": -110.0
+     }
+    },
+    {
+     "lab": "SA -8.5",
+     "fair": 0.4902,
+     "books": {
+      "Best price": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401909451",
+   "game": "SA at DAL",
+   "start": "2026-12-05T02:30Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "DAL ML",
+     "fair": 0.2672,
+     "books": {
+      "Best price": 260.0
+     }
+    },
+    {
+     "lab": "SA ML",
+     "fair": 0.7328,
+     "books": {
+      "Best price": -320.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401909452",
+   "game": "BOS at DET",
+   "start": "2026-12-06T00:30Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Over 208.5",
+     "fair": 0.4945,
+     "books": {
+      "Best price": -105.0
+     }
+    },
+    {
+     "lab": "Under 208.5",
+     "fair": 0.5055,
+     "books": {
+      "Best price": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401909452",
+   "game": "BOS at DET",
+   "start": "2026-12-06T00:30Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "BOS ML",
+     "fair": 0.5467,
+     "books": {
+      "Best price": -132.0
+     }
+    },
+    {
+     "lab": "DET ML",
+     "fair": 0.4533,
+     "books": {
+      "Best price": 112.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401909452",
+   "game": "BOS at DET",
+   "start": "2026-12-06T00:30Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "BOS -2.5",
+     "fair": 0.4902,
+     "books": {
+      "Best price": -105.0
+     }
+    },
+    {
+     "lab": "DET +2.5",
+     "fair": 0.5098,
+     "books": {
+      "Best price": -114.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401909453",
+   "game": "MEM at POR",
+   "start": "2026-12-06T03:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "MEM ML",
+     "fair": 0.3419,
+     "books": {
+      "Best price": 180.0
+     }
+    },
+    {
+     "lab": "POR ML",
+     "fair": 0.6581,
+     "books": {
+      "Best price": -220.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401909453",
+   "game": "MEM at POR",
+   "start": "2026-12-06T03:00Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "MEM +6",
+     "fair": 0.5108,
+     "books": {
+      "Best price": -115.0
+     }
+    },
+    {
+     "lab": "POR -6",
+     "fair": 0.4892,
+     "books": {
+      "Best price": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nba",
+   "game_id": "401909453",
+   "game": "MEM at POR",
+   "start": "2026-12-06T03:00Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Under 225.5",
+     "fair": 0.4968,
+     "books": {
+      "Best price": -110.0
+     }
+    },
+    {
+     "lab": "Over 225.5",
+     "fair": 0.5032,
+     "books": {
+      "Best price": -113.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020457",
+   "game": "DAL at SEA",
+   "start": "2026-12-04T03:00:00Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Over 5.5",
+     "fair": 0.5416,
+     "books": {
+      "BetRivers": -129.0
+     }
+    },
+    {
+     "lab": "Under 5.5",
+     "fair": 0.4584,
+     "books": {
+      "DraftKings": 110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020457",
+   "game": "DAL at SEA",
+   "start": "2026-12-04T03:00:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "DAL ML",
+     "fair": 0.636,
+     "books": {
+      "DraftKings": -192.0
+     }
+    },
+    {
+     "lab": "SEA ML",
+     "fair": 0.364,
+     "books": {
+      "BetMGM": 165.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "game_id": "2026020457",
+   "game": "DAL at SEA",
+   "start": "2026-12-04T03:00:00Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "SEA +1.5",
+     "fair": 0.595,
+     "books": {
+      "Best price": -163.0
+     }
+    },
+    {
+     "lab": "DAL -1.5",
+     "fair": 0.405,
+     "books": {
+      "Best price": 137.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "ufc",
+   "game_id": "ufc_600062700_401937586",
+   "game": "Robert Bryczek vs Anvarbek Daniyalbekov",
+   "start": "2026-12-05T15:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Anvarbek Daniyalbekov ML",
+     "fair": 0.682,
+     "books": {
+      "Best price": -225.0
+     }
+    },
+    {
+     "lab": "Robert Bryczek ML",
+     "fair": 0.318,
+     "books": {
+      "Best price": 193.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "ufc",
+   "game_id": "ufc_600062700_401933603",
+   "game": "JunYong Park vs Marco Tulio",
+   "start": "2026-12-05T15:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Marco Tulio ML",
+     "fair": 0.6196,
+     "books": {
+      "Best price": -175.0
+     }
+    },
+    {
+     "lab": "JunYong Park ML",
+     "fair": 0.3804,
+     "books": {
+      "Best price": 150.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "ufc",
+   "game_id": "ufc_600062700_401933601",
+   "game": "Jafel Filho vs Bruno Silva",
+   "start": "2026-12-05T15:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Jafel Filho ML",
+     "fair": 0.5584,
+     "books": {
+      "Best price": -130.0
+     }
+    },
+    {
+     "lab": "Bruno Silva ML",
+     "fair": 0.4416,
+     "books": {
+      "Best price": 118.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "ufc",
+   "game_id": "ufc_600062700_401936473",
+   "game": "Elves Brener vs Mateusz R\u0119becki",
+   "start": "2026-12-05T15:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Mateusz R\u0119becki ML",
+     "fair": 0.5515,
+     "books": {
+      "Best price": -124.0
+     }
+    },
+    {
+     "lab": "Elves Brener ML",
+     "fair": 0.4485,
+     "books": {
+      "Best price": 116.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "ufc",
+   "game_id": "ufc_600062700_401933606",
+   "game": "Hecher Sosa vs Abdul Hussein",
+   "start": "2026-12-05T15:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Abdul Hussein ML",
+     "fair": 0.6128,
+     "books": {
+      "Best price": -163.0
+     }
+    },
+    {
+     "lab": "Hecher Sosa ML",
+     "fair": 0.3872,
+     "books": {
+      "Best price": 150.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "ufc",
+   "game_id": "ufc_600062700_401933602",
+   "game": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "start": "2026-12-05T15:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Uran Satybaldiev ML",
+     "fair": 0.5624,
+     "books": {
+      "Best price": -135.0
+     }
+    },
+    {
+     "lab": "Ivan Gnizditskiy ML",
+     "fair": 0.4376,
+     "books": {
+      "Best price": 120.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "ufc",
+   "game_id": "ufc_600062700_401933600",
+   "game": "Ion Cutelaba vs Magomed Tuchalov",
+   "start": "2026-12-05T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Magomed Tuchalov ML",
+     "fair": 0.6164,
+     "books": {
+      "Best price": -180.0
+     }
+    },
+    {
+     "lab": "Ion Cutelaba ML",
+     "fair": 0.3836,
+     "books": {
+      "Best price": 153.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "ufc",
+   "game_id": "ufc_600062700_401933599",
+   "game": "Akbar Abdullaev vs Mairon Santos",
+   "start": "2026-12-05T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Akbar Abdullaev ML",
+     "fair": 0.7467,
+     "books": {
+      "Best price": -310.0
+     }
+    },
+    {
+     "lab": "Mairon Santos ML",
+     "fair": 0.2533,
+     "books": {
+      "Best price": 264.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "ufc",
+   "game_id": "ufc_600062700_401933598",
+   "game": "Islam Dulatov vs Levan Chokheli",
+   "start": "2026-12-05T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Islam Dulatov ML",
+     "fair": 0.6009,
+     "books": {
+      "Best price": -155.0
+     }
+    },
+    {
+     "lab": "Levan Chokheli ML",
+     "fair": 0.3991,
+     "books": {
+      "Best price": 140.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "ufc",
+   "game_id": "ufc_600062700_401936244",
+   "game": "Gabriel Santos vs Luke Riley",
+   "start": "2026-12-05T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Luke Riley ML",
+     "fair": 0.552,
+     "books": {
+      "Best price": -129.0
+     }
+    },
+    {
+     "lab": "Gabriel Santos ML",
+     "fair": 0.448,
+     "books": {
+      "Best price": 110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "ufc",
+   "game_id": "ufc_600062700_401933596",
+   "game": "Yaroslav Amosov vs Ian Machado Garry",
+   "start": "2026-12-05T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Ian Machado Garry ML",
+     "fair": 0.6053,
+     "books": {
+      "Best price": -160.0
+     }
+    },
+    {
+     "lab": "Yaroslav Amosov ML",
+     "fair": 0.3947,
+     "books": {
+      "Best price": 150.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "ufc",
+   "game_id": "ufc_600062700_401933595",
+   "game": "Shara Magomedov vs Israel Adesanya",
+   "start": "2026-12-05T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Shara Magomedov ML",
+     "fair": 0.3927,
+     "books": {
+      "Best price": 145.0
+     }
+    },
+    {
+     "lab": "Israel Adesanya ML",
+     "fair": 0.6073,
+     "books": {
+      "Best price": -162.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_MIN_NE",
+   "game": "MIN at NE",
+   "start": "2026-12-11T01:15Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "MIN -6.5",
+     "fair": 0.5,
+     "books": {
+      "FanDuel": -105.0
+     }
+    },
+    {
+     "lab": "NE +6.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_MIN_NE",
+   "game": "MIN at NE",
+   "start": "2026-12-11T01:15Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "MIN ML",
+     "fair": 0.7061,
+     "books": {
+      "Best price": -277.0
+     }
+    },
+    {
+     "lab": "NE ML",
+     "fair": 0.2939,
+     "books": {
+      "Best price": 227.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_MIN_NE",
+   "game": "MIN at NE",
+   "start": "2026-12-11T01:15Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Over 39.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    },
+    {
+     "lab": "Under 39.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_ATL_CLE",
+   "game": "ATL at CLE",
+   "start": "2026-12-13T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "CLE ML",
+     "fair": 0.5144,
+     "books": {
+      "Caesars": -105.0
+     }
+    },
+    {
+     "lab": "ATL ML",
+     "fair": 0.4856,
+     "books": {
+      "FanDuel": 102.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_ATL_CLE",
+   "game": "ATL at CLE",
+   "start": "2026-12-13T18:00Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Under 40.5",
+     "fair": 0.5011,
+     "books": {
+      "FanDuel": -105.0
+     }
+    },
+    {
+     "lab": "Over 40.5",
+     "fair": 0.4989,
+     "books": {
+      "Best price": -109.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_ATL_CLE",
+   "game": "ATL at CLE",
+   "start": "2026-12-13T18:00Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "ATL +1.5",
+     "fair": 0.512,
+     "books": {
+      "FanDuel": -110.0
+     }
+    },
+    {
+     "lab": "CLE -1.5",
+     "fair": 0.488,
+     "books": {
+      "Best price": -104.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_CHI_MIA",
+   "game": "CHI at MIA",
+   "start": "2026-12-13T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "MIA ML",
+     "fair": 0.1105,
+     "books": {
+      "FanDuel": 980.0
+     }
+    },
+    {
+     "lab": "CHI ML",
+     "fair": 0.8895,
+     "books": {
+      "Best price": -1240.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_CHI_MIA",
+   "game": "CHI at MIA",
+   "start": "2026-12-13T18:00Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "MIA +15.5",
+     "fair": 0.5011,
+     "books": {
+      "FanDuel": -100.0
+     }
+    },
+    {
+     "lab": "CHI -15.5",
+     "fair": 0.4989,
+     "books": {
+      "Best price": -109.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_CHI_MIA",
+   "game": "CHI at MIA",
+   "start": "2026-12-13T18:00Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Over 44.5",
+     "fair": 0.5011,
+     "books": {
+      "Best price": -110.0
+     }
+    },
+    {
+     "lab": "Under 44.5",
+     "fair": 0.4989,
+     "books": {
+      "Best price": -109.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_DEN_NYJ",
+   "game": "DEN at NYJ",
+   "start": "2026-12-13T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "NYJ ML",
+     "fair": 0.3626,
+     "books": {
+      "Caesars": 180.0
+     }
+    },
+    {
+     "lab": "DEN ML",
+     "fair": 0.6374,
+     "books": {
+      "FanDuel": -172.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_DEN_NYJ",
+   "game": "DEN at NYJ",
+   "start": "2026-12-13T18:00Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Under 42.5",
+     "fair": 0.5,
+     "books": {
+      "FanDuel": -100.0
+     }
+    },
+    {
+     "lab": "Over 42.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_DEN_NYJ",
+   "game": "DEN at NYJ",
+   "start": "2026-12-13T18:00Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "NYJ +3.5",
+     "fair": 0.488,
+     "books": {
+      "Best price": -104.0
+     }
+    },
+    {
+     "lab": "DEN -3.5",
+     "fair": 0.512,
+     "books": {
+      "Best price": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_HOU_WAS",
+   "game": "HOU at WAS",
+   "start": "2026-12-13T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "HOU ML",
+     "fair": 0.5534,
+     "books": {
+      "Caesars": -125.0
+     }
+    },
+    {
+     "lab": "WAS ML",
+     "fair": 0.4466,
+     "books": {
+      "Best price": 115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_HOU_WAS",
+   "game": "HOU at WAS",
+   "start": "2026-12-13T18:00Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "HOU -2.5",
+     "fair": 0.5,
+     "books": {
+      "FanDuel": -105.0
+     }
+    },
+    {
+     "lab": "WAS +2.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_HOU_WAS",
+   "game": "HOU at WAS",
+   "start": "2026-12-13T18:00Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Over 46.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    },
+    {
+     "lab": "Under 46.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_IND_PHI",
+   "game": "IND at PHI",
+   "start": "2026-12-13T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "IND ML",
+     "fair": 0.3726,
+     "books": {
+      "Best price": 158.0
+     }
+    },
+    {
+     "lab": "PHI ML",
+     "fair": 0.6274,
+     "books": {
+      "Best price": -188.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_IND_PHI",
+   "game": "IND at PHI",
+   "start": "2026-12-13T18:00Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "PHI -3.5",
+     "fair": 0.5011,
+     "books": {
+      "Best price": -110.0
+     }
+    },
+    {
+     "lab": "IND +3.5",
+     "fair": 0.4989,
+     "books": {
+      "Best price": -109.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_IND_PHI",
+   "game": "IND at PHI",
+   "start": "2026-12-13T18:00Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Over 42.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    },
+    {
+     "lab": "Under 42.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_KC_CIN",
+   "game": "KC at CIN",
+   "start": "2026-12-13T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "CIN ML",
+     "fair": 0.5316,
+     "books": {
+      "FanDuel": -118.0
+     }
+    },
+    {
+     "lab": "KC ML",
+     "fair": 0.4684,
+     "books": {
+      "Best price": 105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_KC_CIN",
+   "game": "KC at CIN",
+   "start": "2026-12-13T18:00Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "CIN -1.5",
+     "fair": 0.5,
+     "books": {
+      "FanDuel": -105.0
+     }
+    },
+    {
+     "lab": "KC +1.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_KC_CIN",
+   "game": "KC at CIN",
+   "start": "2026-12-13T18:00Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Over 49.5",
+     "fair": 0.488,
+     "books": {
+      "Best price": -104.0
+     }
+    },
+    {
+     "lab": "Under 49.5",
+     "fair": 0.512,
+     "books": {
+      "Best price": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_NO_CAR",
+   "game": "NO at CAR",
+   "start": "2026-12-13T18:00Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "CAR -6.5",
+     "fair": 0.512,
+     "books": {
+      "FanDuel": -105.0
+     }
+    },
+    {
+     "lab": "NO +6.5",
+     "fair": 0.488,
+     "books": {
+      "Best price": -104.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_NO_CAR",
+   "game": "NO at CAR",
+   "start": "2026-12-13T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "NO ML",
+     "fair": 0.2818,
+     "books": {
+      "Best price": 241.0
+     }
+    },
+    {
+     "lab": "CAR ML",
+     "fair": 0.7182,
+     "books": {
+      "Best price": -296.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_NO_CAR",
+   "game": "NO at CAR",
+   "start": "2026-12-13T18:00Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Over 44.5",
+     "fair": 0.488,
+     "books": {
+      "Best price": -104.0
+     }
+    },
+    {
+     "lab": "Under 44.5",
+     "fair": 0.512,
+     "books": {
+      "Best price": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_TB_BAL",
+   "game": "TB at BAL",
+   "start": "2026-12-13T18:00Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "TB +1.5",
+     "fair": 0.4902,
+     "books": {
+      "FanDuel": -100.0
+     }
+    },
+    {
+     "lab": "BAL -1.5",
+     "fair": 0.5098,
+     "books": {
+      "Best price": -114.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_TB_BAL",
+   "game": "TB at BAL",
+   "start": "2026-12-13T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "BAL ML",
+     "fair": 0.5399,
+     "books": {
+      "Best price": -128.0
+     }
+    },
+    {
+     "lab": "TB ML",
+     "fair": 0.4601,
+     "books": {
+      "Best price": 109.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_TB_BAL",
+   "game": "TB at BAL",
+   "start": "2026-12-13T18:00Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Under 43.5",
+     "fair": 0.488,
+     "books": {
+      "Best price": -104.0
+     }
+    },
+    {
+     "lab": "Over 43.5",
+     "fair": 0.512,
+     "books": {
+      "Best price": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_TEN_DET",
+   "game": "TEN at DET",
+   "start": "2026-12-13T18:00Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "TEN ML",
+     "fair": 0.1403,
+     "books": {
+      "FanDuel": 610.0
+     }
+    },
+    {
+     "lab": "DET ML",
+     "fair": 0.8597,
+     "books": {
+      "Best price": -850.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_TEN_DET",
+   "game": "TEN at DET",
+   "start": "2026-12-13T18:00Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "DET -12.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    },
+    {
+     "lab": "TEN +12.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_TEN_DET",
+   "game": "TEN at DET",
+   "start": "2026-12-13T18:00Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Over 54.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    },
+    {
+     "lab": "Under 54.5",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_LAC_LV",
+   "game": "LAC at LV",
+   "start": "2026-12-13T21:05Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "LV ML",
+     "fair": 0.5874,
+     "books": {
+      "Best price": -157.0
+     }
+    },
+    {
+     "lab": "LAC ML",
+     "fair": 0.4126,
+     "books": {
+      "Best price": 133.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_LAC_LV",
+   "game": "LAC at LV",
+   "start": "2026-12-13T21:05Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Over 42.5",
+     "fair": 0.5011,
+     "books": {
+      "Best price": -110.0
+     }
+    },
+    {
+     "lab": "Under 42.5",
+     "fair": 0.4989,
+     "books": {
+      "Best price": -109.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_LAC_LV",
+   "game": "LAC at LV",
+   "start": "2026-12-13T21:05Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "LV -3",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    },
+    {
+     "lab": "LAC +3",
+     "fair": 0.5,
+     "books": {
+      "Best price": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_LA_SF",
+   "game": "LA at SF",
+   "start": "2026-12-13T21:25Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "LA ML",
+     "fair": 0.384,
+     "books": {
+      "FanDuel": 166.0
+     }
+    },
+    {
+     "lab": "SF ML",
+     "fair": 0.616,
+     "books": {
+      "Best price": -179.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_LA_SF",
+   "game": "LA at SF",
+   "start": "2026-12-13T21:25Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "LA +3.5",
+     "fair": 0.512,
+     "books": {
+      "FanDuel": -110.0
+     }
+    },
+    {
+     "lab": "SF -3.5",
+     "fair": 0.488,
+     "books": {
+      "Best price": -104.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_LA_SF",
+   "game": "LA at SF",
+   "start": "2026-12-13T21:25Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Under 46.5",
+     "fair": 0.488,
+     "books": {
+      "Best price": -104.0
+     }
+    },
+    {
+     "lab": "Over 46.5",
+     "fair": 0.512,
+     "books": {
+      "Best price": -115.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_NYG_SEA",
+   "game": "NYG at SEA",
+   "start": "2026-12-13T21:25Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "NYG ML",
+     "fair": 0.2663,
+     "books": {
+      "Caesars": 305.0
+     }
+    },
+    {
+     "lab": "SEA ML",
+     "fair": 0.7337,
+     "books": {
+      "DraftKings": -320.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_NYG_SEA",
+   "game": "NYG at SEA",
+   "start": "2026-12-13T21:25Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Over 41.5",
+     "fair": 0.5098,
+     "books": {
+      "FanDuel": -105.0
+     }
+    },
+    {
+     "lab": "Under 41.5",
+     "fair": 0.4902,
+     "books": {
+      "Best price": -105.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_NYG_SEA",
+   "game": "NYG at SEA",
+   "start": "2026-12-13T21:25Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "SEA -7",
+     "fair": 0.5033,
+     "books": {
+      "FanDuel": -104.0
+     }
+    },
+    {
+     "lab": "NYG +7",
+     "fair": 0.4967,
+     "books": {
+      "Best price": -108.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_BUF_GB",
+   "game": "BUF at GB",
+   "start": "2026-12-14T01:20Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "GB ML",
+     "fair": 0.421,
+     "books": {
+      "FanDuel": 136.0
+     }
+    },
+    {
+     "lab": "BUF ML",
+     "fair": 0.579,
+     "books": {
+      "Best price": -152.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_BUF_GB",
+   "game": "BUF at GB",
+   "start": "2026-12-14T01:20Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Under 46.5",
+     "fair": 0.5011,
+     "books": {
+      "FanDuel": -105.0
+     }
+    },
+    {
+     "lab": "Over 46.5",
+     "fair": 0.4989,
+     "books": {
+      "Best price": -109.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_BUF_GB",
+   "game": "BUF at GB",
+   "start": "2026-12-14T01:20Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "GB +3",
+     "fair": 0.512,
+     "books": {
+      "FanDuel": -110.0
+     }
+    },
+    {
+     "lab": "BUF -3",
+     "fair": 0.488,
+     "books": {
+      "Best price": -104.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_PIT_JAX",
+   "game": "PIT at JAX",
+   "start": "2026-12-15T01:15Z",
+   "mk": "total",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "Over 42.5",
+     "fair": 0.4989,
+     "books": {
+      "FanDuel": -105.0
+     }
+    },
+    {
+     "lab": "Under 42.5",
+     "fair": 0.5011,
+     "books": {
+      "Best price": -110.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_PIT_JAX",
+   "game": "PIT at JAX",
+   "start": "2026-12-15T01:15Z",
+   "mk": "ml",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "JAX ML",
+     "fair": 0.7307,
+     "books": {
+      "Best price": -317.0
+     }
+    },
+    {
+     "lab": "PIT ML",
+     "fair": 0.2693,
+     "books": {
+      "Best price": 257.0
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nfl",
+   "game_id": "2026_14_PIT_JAX",
+   "game": "PIT at JAX",
+   "start": "2026-12-15T01:15Z",
+   "mk": "spread",
+   "line": null,
+   "n_books": 1,
+   "from": "bets.json",
+   "sides": [
+    {
+     "lab": "JAX -7",
+     "fair": 0.5055,
+     "books": {
+      "Best price": -112.0
+     }
+    },
+    {
+     "lab": "PIT +7",
+     "fair": 0.4945,
+     "books": {
+      "Best price": -107.0
+     }
+    }
+   ]
+  }
+ ],
+ "bonus_best": [
+  {
+   "sport": "nfl",
+   "game": "CIN at CLE",
+   "start": "2026-12-06T18:00Z",
+   "keep_pct": 75.64,
+   "bonus": {
+    "lab": "CLE ML",
+    "book": "BetRivers",
+    "price": 295.0
+   },
+   "cash": {
+    "lab": "CIN ML",
+    "book": "FanDuel",
+    "price": -290.0,
+    "per_100_bonus": 219.36
+   }
+  },
+  {
+   "sport": "nfl",
+   "game": "NYG at SEA",
+   "start": "2026-12-13T21:25Z",
+   "keep_pct": 72.62,
+   "bonus": {
+    "lab": "NYG ML",
+    "book": "Caesars",
+    "price": 305.0
+   },
+   "cash": {
+    "lab": "SEA ML",
+    "book": "DraftKings",
+    "price": -320.0,
+    "per_100_bonus": 232.38
+   }
+  },
+  {
+   "sport": "cfb",
+   "game": "IU at UCLA",
+   "start": "2026-12-06T01:00Z",
+   "keep_pct": 72.46,
+   "bonus": {
+    "lab": "UCLA ML",
+    "book": "FanDuel",
+    "price": 500.0
+   },
+   "cash": {
+    "lab": "IU ML",
+    "book": "BetRivers",
+    "price": -590.0,
+    "per_100_bonus": 427.54
+   }
+  },
+  {
+   "sport": "cfb",
+   "game": "IU at UCLA",
+   "start": "2026-12-06T01:00Z",
+   "keep_pct": 72.46,
+   "bonus": {
+    "lab": "UCLA ML",
+    "book": "BetMGM",
+    "price": 500.0
+   },
+   "cash": {
+    "lab": "IU ML",
+    "book": "BetRivers",
+    "price": -590.0,
+    "per_100_bonus": 427.54
+   }
+  },
+  {
+   "sport": "nfl",
+   "game": "BUF at NE",
+   "start": "2026-12-06T21:25Z",
+   "keep_pct": 71.67,
+   "bonus": {
+    "lab": "NE ML",
+    "book": "FanDuel",
+    "price": 430.0
+   },
+   "cash": {
+    "lab": "BUF ML",
+    "book": "Fanatics",
+    "price": -500.0,
+    "per_100_bonus": 358.33
+   }
+  },
+  {
+   "sport": "nfl",
+   "game": "BUF at NE",
+   "start": "2026-12-06T21:25Z",
+   "keep_pct": 71.67,
+   "bonus": {
+    "lab": "NE ML",
+    "book": "BetRivers",
+    "price": 430.0
+   },
+   "cash": {
+    "lab": "BUF ML",
+    "book": "Fanatics",
+    "price": -500.0,
+    "per_100_bonus": 358.33
+   }
+  },
+  {
+   "sport": "nfl",
+   "game": "MIA at DEN",
+   "start": "2026-12-06T21:05Z",
+   "keep_pct": 70.97,
+   "bonus": {
+    "lab": "MIA ML",
+    "book": "FanDuel",
+    "price": 1100.0
+   },
+   "cash": {
+    "lab": "DEN ML",
+    "book": "Caesars",
+    "price": -1450.0,
+    "per_100_bonus": 1029.03
+   }
+  },
+  {
+   "sport": "cfb",
+   "game": "IU at UCLA",
+   "start": "2026-12-06T01:00Z",
+   "keep_pct": 68.84,
+   "bonus": {
+    "lab": "UCLA ML",
+    "book": "bet365",
+    "price": 475.0
+   },
+   "cash": {
+    "lab": "IU ML",
+    "book": "BetRivers",
+    "price": -590.0,
+    "per_100_bonus": 406.16
+   }
+  },
+  {
+   "sport": "nfl",
+   "game": "LAC at TB",
+   "start": "2026-12-06T18:00Z",
+   "keep_pct": 68.41,
+   "bonus": {
+    "lab": "LAC ML",
+    "book": "DraftKings",
+    "price": 301.0
+   },
+   "cash": {
+    "lab": "TB ML",
+    "book": "Fanatics",
+    "price": -340.0,
+    "per_100_bonus": 232.59
+   }
+  },
+  {
+   "sport": "cfb",
+   "game": "IU at UCLA",
+   "start": "2026-12-06T01:00Z",
+   "keep_pct": 68.12,
+   "bonus": {
+    "lab": "UCLA ML",
+    "book": "Fanatics",
+    "price": 470.0
+   },
+   "cash": {
+    "lab": "IU ML",
+    "book": "BetRivers",
+    "price": -590.0,
+    "per_100_bonus": 401.88
+   }
+  },
+  {
+   "sport": "nfl",
+   "game": "MIA at DEN",
+   "start": "2026-12-06T21:05Z",
+   "keep_pct": 67.74,
+   "bonus": {
+    "lab": "MIA ML",
+    "book": "BetMGM",
+    "price": 1050.0
+   },
+   "cash": {
+    "lab": "DEN ML",
+    "book": "Caesars",
+    "price": -1450.0,
+    "per_100_bonus": 982.26
+   }
+  },
+  {
+   "sport": "cfb",
+   "game": "SDSU at BOIS",
+   "start": "2026-12-05T01:00Z",
+   "keep_pct": 67.65,
+   "bonus": {
+    "lab": "SDSU ML",
+    "book": "BetMGM",
+    "price": 575.0
+   },
+   "cash": {
+    "lab": "BOIS ML",
+    "book": "BetMGM",
+    "price": -750.0,
+    "per_100_bonus": 507.35
+   }
+  },
+  {
+   "sport": "nhl",
+   "game": "SJS at NJD",
+   "start": "2026-12-02T00:30Z",
+   "keep_pct": 67.14,
+   "bonus": {
+    "lab": "SJS ML",
+    "book": "BetRivers",
+    "price": 235.0
+   },
+   "cash": {
+    "lab": "NJD ML",
+    "book": "FanDuel",
+    "price": -250.0,
+    "per_100_bonus": 167.86
+   }
+  },
+  {
+   "sport": "nfl",
+   "game": "MIA at DEN",
+   "start": "2026-12-06T21:05Z",
+   "keep_pct": 67.1,
+   "bonus": {
+    "lab": "MIA ML",
+    "book": "DraftKings",
+    "price": 1040.0
+   },
+   "cash": {
+    "lab": "DEN ML",
+    "book": "Caesars",
+    "price": -1450.0,
+    "per_100_bonus": 972.9
+   }
+  },
+  {
+   "sport": "nfl",
+   "game": "CIN at CLE",
+   "start": "2026-12-06T18:00Z",
+   "keep_pct": 66.67,
+   "bonus": {
+    "lab": "CLE ML",
+    "book": "Caesars",
+    "price": 260.0
+   },
+   "cash": {
+    "lab": "CIN ML",
+    "book": "FanDuel",
+    "price": -290.0,
+    "per_100_bonus": 193.33
+   }
+  },
+  {
+   "sport": "nfl",
+   "game": "BUF at NE",
+   "start": "2026-12-06T21:25Z",
+   "keep_pct": 66.67,
+   "bonus": {
+    "lab": "NE ML",
+    "book": "bet365",
+    "price": 400.0
+   },
+   "cash": {
+    "lab": "BUF ML",
+    "book": "Fanatics",
+    "price": -500.0,
+    "per_100_bonus": 333.33
+   }
+  },
+  {
+   "sport": "nfl",
+   "game": "DEN at NYJ",
+   "start": "2026-12-13T18:00Z",
+   "keep_pct": 66.18,
+   "bonus": {
+    "lab": "NYJ ML",
+    "book": "Caesars",
+    "price": 180.0
+   },
+   "cash": {
+    "lab": "DEN ML",
+    "book": "FanDuel",
+    "price": -172.0,
+    "per_100_bonus": 113.82
+   }
+  },
+  {
+   "sport": "cfb",
+   "game": "JXST at LIB",
+   "start": "2026-12-04T23:00Z",
+   "keep_pct": 66.13,
+   "bonus": {
+    "lab": "JXST ML",
+    "book": "DraftKings",
+    "price": 410.0
+   },
+   "cash": {
+    "lab": "LIB ML",
+    "book": "FanDuel",
+    "price": -520.0,
+    "per_100_bonus": 343.87
+   }
+  },
+  {
+   "sport": "cfb",
+   "game": "JXST at LIB",
+   "start": "2026-12-04T23:00Z",
+   "keep_pct": 66.13,
+   "bonus": {
+    "lab": "JXST ML",
+    "book": "Fanatics",
+    "price": 410.0
+   },
+   "cash": {
+    "lab": "LIB ML",
+    "book": "FanDuel",
+    "price": -520.0,
+    "per_100_bonus": 343.87
+   }
+  },
+  {
+   "sport": "nfl",
+   "game": "DAL at SEA",
+   "start": "2026-12-08T01:15Z",
+   "keep_pct": 65.16,
+   "bonus": {
+    "lab": "DAL ML",
+    "book": "bet365",
+    "price": 260.0
+   },
+   "cash": {
+    "lab": "SEA ML",
+    "book": "DraftKings",
+    "price": -299.0,
+    "per_100_bonus": 194.84
+   }
+  },
+  {
+   "sport": "nfl",
+   "game": "CIN at CLE",
+   "start": "2026-12-06T18:00Z",
+   "keep_pct": 64.1,
+   "bonus": {
+    "lab": "CLE ML",
+    "book": "Fanatics",
+    "price": 250.0
+   },
+   "cash": {
+    "lab": "CIN ML",
+    "book": "FanDuel",
+    "price": -290.0,
+    "per_100_bonus": 185.9
+   }
+  }
+ ],
+ "errors": [],
+ "rules": {
+  "arb": "same game, market and line: the best price on each side at two different US books adds to under 100% implied; stake each side in proportion to its implied chance and both outcomes return the same",
+  "middle": "two numbers on one game at two books; both bets win if the result lands between them. Chance from past final scores (NFL / college: games with a similar line; NBA / WNBA: normal; NHL: Poisson). Kept when the average result is 0 or better.",
+  "bonus": "a bonus bet returns only its profit: bonus B at decimal price dX, cash B(dX-1)/dY on the other side keeps B(dX-1)(dY-1)/dY whatever happens",
+  "fair": "median of the books' no-vig chances at that line (multiplicative de-vig)",
+  "bettable": [
+   "BetMGM",
+   "BetRivers",
+   "Caesars",
+   "DraftKings",
+   "FanDuel",
+   "Fanatics",
+   "bet365"
+  ],
+  "clean": "games not started; 0-15% vig per book; books more than 8 implied points from the other books' median dropped; no consensus, 'Open', in-play or alternate lines"
+ },
+ "seconds": 2.3
+}
