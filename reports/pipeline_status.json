@@ -1,0 +1,9 @@
+{
+    "started":  "2026-12-15 07:10",
+    "finished":  "2026-12-15 08:23",
+    "steps":  55,
+    "failed":  [
+                   "hockey (NHL): data, ratings, game book, simulations"
+               ],
+    "ok":  false
+}
